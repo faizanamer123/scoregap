@@ -145,7 +145,7 @@ Using the GGUF directly in another llama.cpp client works too. Use the exact sys
 | Step | What | Where |
 | --- | --- | --- |
 | Data | NVD JSON 2.0 feeds 2019–2026 (SHA-256 checked). Labels are only vectors whose source is `nvd@nist.gov`. Split by publication date: train ≤ 2025, test = 2026, frozen first. Exact and near-duplicates of test text (TF-IDF cosine ≥ 0.90) removed. | `src/scoregap/data/`, [data/README.md](data/README.md) |
-| Training | LoRA r16/α32 on all attention and MLP projections of `Qwen/Qwen3-1.7B` @ `70d244cc`, 16-bit, Unsloth. Newest 80,000 NIST-scored CVEs (2022–2025), 1 epoch, lr 2e-4 cosine, batch 8, loss on the answer only. **4.4 h on one free Kaggle T4**, 3.9 GiB peak VRAM. | `scripts/train_unsloth.py`, `notebooks/train_scoregap_run3_kaggle.ipynb` |
+| Training | LoRA r16/α32 on all attention and MLP projections of `Qwen/Qwen3-1.7B` @ `70d244cc`, 16-bit, Unsloth. Newest 80,000 NIST-scored CVEs (2022–2025), 1 epoch, lr 2e-4 cosine, batch 8, loss on the answer only. **One free Kaggle T4**, 3.9 GiB peak VRAM. | `scripts/train_unsloth.py`, `notebooks/train_scoregap_run3_kaggle.ipynb` |
 | Export | Merged in bf16 → llama.cpp `convert_hf_to_gguf.py` → `llama-quantize Q4_K_M` (1.1 GB) | `scripts/export_gguf.sh` |
 | Inference | llama.cpp server on 127.0.0.1; parser, validator and a CVSS 3.1 calculator verified against 352,610 NVD scores (0 mismatches) | `src/scoregap/inference/` |
 | Evaluation | Ten other systems (base models zero-, few-shot and retrieval, TF-IDF, majority, the vendor score, our earlier fine-tune) on the same frozen rows, paired bootstrap, subgroup analysis, confidence calibration, speed | `src/scoregap/evaluation/`, [results/final_report.md](results/final_report.md) |

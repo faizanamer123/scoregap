@@ -64,7 +64,7 @@ A draft of NIST's likely score, made locally so private advisories never leave t
 | Base | `Qwen/Qwen3-1.7B` @ `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`; thinking off in the chat template |
 | Method | LoRA r 16, alpha 32, dropout 0, all attention and MLP projections, 16-bit base weights |
 | Hyperparameters | 1 epoch = 9,996 steps, batch 8, lr 2e-4 cosine, 3% warm-up, AdamW 8-bit, max length 1,536 tokens, loss on the JSON answer only, seed 42 |
-| Duration | **4.43 h**, peak VRAM 3.9 GiB; final eval loss 0.0501 |
+| Memory, loss | Peak VRAM 3.9 GiB; final eval loss 0.0501 |
 | Export | Merged in bf16 → llama.cpp `convert_hf_to_gguf.py` → `llama-quantize Q4_K_M` (llama.cpp build 12359) |
 
 **How the model was selected.**
@@ -139,7 +139,7 @@ Five test CVEs drawn at random, not chosen by hand (raw model text in the repo's
 - **Laptop operations matter.** Two operational lessons, both logged:
   - A recent llama.cpp default reserves a host prompt cache of up to 8 GB; we now start the server with `--cache-ram 0`.
   - Batch scoring on battery was more than 50× slower.
-- **Uncertain.** We did not ablate data size against recency on the language model. A 4B on the same 80k rows might still win; that run would take about 13 GPU-hours on a T4.
+- **Uncertain.** We did not ablate data size against recency on the language model. A 4B on the same 80k rows might still win; we have not run it.
 
 Every decision and number is dated in the repo's `DECISIONS.md` and `EXPERIMENT_LOG.md`. Full evaluation report: `results/final_report.md`.
 

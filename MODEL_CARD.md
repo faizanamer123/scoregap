@@ -126,7 +126,7 @@ tokenizer = AutoTokenizer.from_pretrained(repo, subfolder="adapter")   # chat te
 | Data | Newest 80,000 rows of 120,751 NIST-scored CVEs from 2019–2025 (2022: 19,941 · 2023: 24,436 · 2024: 21,943 · 2025: 13,680); 79,966 used after tokenisation |
 | Target | `{"vector": NIST's CVSS v3.1 vector, "cwe": NIST's CWE, else the vendor's CWE, else NVD-CWE-noinfo}`. Loss on the answer tokens only |
 | Hyperparameters | 1 epoch (9,996 steps), batch 8, lr 2e-4 cosine, warm-up 3%, AdamW 8-bit, max length 1,536, seed 42 |
-| Hardware and time | 1 × NVIDIA T4 (free Kaggle notebook), **4.43 h**, peak VRAM 3.9 GiB |
+| Hardware | 1 × NVIDIA T4 (free Kaggle notebook), peak VRAM 3.9 GiB |
 | Software | Unsloth 2026.11.11, PyTorch 2.11.0, Transformers 4.57.6, TRL 0.22.2, PEFT 0.21.2 |
 | Final eval loss | 0.0501 (500 held-out 2025 rows) |
 
