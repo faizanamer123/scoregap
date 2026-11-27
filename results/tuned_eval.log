@@ -1,0 +1,67 @@
+tuned: 2000 rows, 0 already done, 2000 to run
+  100/2000  2.74 rows/s
+  200/2000  2.86 rows/s
+  300/2000  2.66 rows/s
+  400/2000  2.71 rows/s
+  500/2000  2.76 rows/s
+  600/2000  2.78 rows/s
+  700/2000  2.55 rows/s
+  800/2000  2.56 rows/s
+  900/2000  2.56 rows/s
+  1000/2000  2.50 rows/s
+  1100/2000  2.49 rows/s
+  1200/2000  2.49 rows/s
+  1300/2000  2.47 rows/s
+  1400/2000  2.42 rows/s
+  1500/2000  2.40 rows/s
+  1600/2000  2.39 rows/s
+  1700/2000  2.42 rows/s
+  1800/2000  2.38 rows/s
+  1900/2000  2.39 rows/s
+  2000/2000  2.40 rows/s
+done in 835s -> /Volumes/Projects/Hackathon/scoregap/results/predictions/tuned.jsonl
+tuned_grammar: 2000 rows, 0 already done, 2000 to run
+  100/2000  2.66 rows/s
+  200/2000  2.80 rows/s
+  300/2000  2.62 rows/s
+  400/2000  2.69 rows/s
+  500/2000  2.74 rows/s
+  600/2000  2.74 rows/s
+  700/2000  2.55 rows/s
+  800/2000  2.56 rows/s
+  900/2000  2.56 rows/s
+  1000/2000  2.51 rows/s
+  1100/2000  2.51 rows/s
+  1200/2000  2.51 rows/s
+  1300/2000  2.50 rows/s
+  1400/2000  2.47 rows/s
+  1500/2000  2.45 rows/s
+  1600/2000  2.43 rows/s
+  1700/2000  2.45 rows/s
+  1800/2000  2.42 rows/s
+  1900/2000  2.43 rows/s
+  2000/2000  2.45 rows/s
+done in 817s -> /Volumes/Projects/Hackathon/scoregap/results/predictions/tuned_grammar.jsonl
+base_retrieval: 2000 rows, 40 already done, 1960 to run
+  100/1960  0.58 rows/s
+  200/1960  0.59 rows/s
+  300/1960  0.57 rows/s
+  400/1960  0.56 rows/s
+  500/1960  0.56 rows/s
+  600/1960  0.55 rows/s
+  700/1960  0.56 rows/s
+  800/1960  0.55 rows/s
+  900/1960  0.55 rows/s
+  1000/1960  0.54 rows/s
+  1100/1960  0.53 rows/s
+  1200/1960  0.53 rows/s
+  1300/1960  0.52 rows/s
+  1400/1960  0.52 rows/s
+  1500/1960  0.52 rows/s
+  1600/1960  0.52 rows/s
+  1700/1960  0.52 rows/s
+  1800/1960  0.52 rows/s
+  1900/1960  0.52 rows/s
+  1960/1960  0.52 rows/s
+done in 3742s -> /Volumes/Projects/Hackathon/scoregap/results/predictions/base_retrieval.jsonl
+ALL_DONE

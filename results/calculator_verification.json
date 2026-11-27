@@ -1,0 +1,145 @@
+{
+  "generated_at_utc": "2026-11-24T21:11:37+00:00",
+  "calculator": "scoregap.inference.cvss_calculator",
+  "reference_library_for_explanations": "cvss 3.6",
+  "comparison": "score and severity exact; impact/exploitability to 1 decimal (abs diff < 1e-9)",
+  "feeds_checked": 8,
+  "cve_records_read": 302978,
+  "cves_with_v31": 272067,
+  "entries_checked": 352610,
+  "all_feeds_fully_read": true,
+  "groups": {
+    "nvd@nist.gov": {
+      "entries": 146974,
+      "vector_rejected": 0,
+      "compared": 146974,
+      "entries_with_any_mismatch": 0,
+      "mismatches": {
+        "score": 0,
+        "severity": 0,
+        "impact": 0,
+        "exploitability": 0
+      },
+      "published_value_missing": {
+        "score": 0,
+        "severity": 0,
+        "impact": 0,
+        "exploitability": 0
+      },
+      "rejected_reasons": {},
+      "mismatch_verdicts": {},
+      "negative_raw_impact_entries": 0,
+      "negative_raw_impact_published_impactScore": {}
+    },
+    "other_sources": {
+      "entries": 205636,
+      "vector_rejected": 0,
+      "compared": 205636,
+      "entries_with_any_mismatch": 0,
+      "mismatches": {
+        "score": 0,
+        "severity": 0,
+        "impact": 0,
+        "exploitability": 0
+      },
+      "published_value_missing": {
+        "score": 0,
+        "severity": 0,
+        "impact": 0,
+        "exploitability": 0
+      },
+      "rejected_reasons": {},
+      "mismatch_verdicts": {},
+      "negative_raw_impact_entries": 4,
+      "negative_raw_impact_published_impactScore": {
+        "0.0": 4
+      }
+    }
+  },
+  "total_mismatching_fields": 0,
+  "mismatch_examples": [],
+  "all_mismatches": [],
+  "feeds": [
+    {
+      "file": "nvdcve-2.0-2019.json.gz",
+      "cve_records": 17689,
+      "cves_with_v31": 11062,
+      "v31_entries": 11894,
+      "header_totalResults": 17689,
+      "all_records_read": true,
+      "json_sha256": "95c9b2799fee274af9672513912700ba10b2b29368ab0c44d0f39e44d8592527",
+      "seconds": 1.0
+    },
+    {
+      "file": "nvdcve-2.0-2020.json.gz",
+      "cve_records": 21142,
+      "cves_with_v31": 19381,
+      "v31_entries": 23315,
+      "header_totalResults": 21142,
+      "all_records_read": true,
+      "json_sha256": "a1ce99b84cd4fad5bf18f26e8ac102233e09f188ef9caf61f9cce50bc26e2f07",
+      "seconds": 1.6
+    },
+    {
+      "file": "nvdcve-2.0-2021.json.gz",
+      "cve_records": 23501,
+      "cves_with_v31": 22452,
+      "v31_entries": 29904,
+      "header_totalResults": 23501,
+      "all_records_read": true,
+      "json_sha256": "30401ac4674929c86564562bc2b23602c8946deabae42fb5975c708a091eedda",
+      "seconds": 1.8
+    },
+    {
+      "file": "nvdcve-2.0-2022.json.gz",
+      "cve_records": 27642,
+      "cves_with_v31": 26142,
+      "v31_entries": 39886,
+      "header_totalResults": 27642,
+      "all_records_read": true,
+      "json_sha256": "b78f74afca7503baace757d13e255286a84adfca4ccfc8d0969572afb9a5478f",
+      "seconds": 4.0
+    },
+    {
+      "file": "nvdcve-2.0-2023.json.gz",
+      "cve_records": 31517,
+      "cves_with_v31": 30056,
+      "v31_entries": 49398,
+      "header_totalResults": 31517,
+      "all_records_read": true,
+      "json_sha256": "630218f7575ab939f1a267861f4b5cf88d868686cc292b19e1eb163c8a6eb032",
+      "seconds": 2.9
+    },
+    {
+      "file": "nvdcve-2.0-2024.json.gz",
+      "cve_records": 39382,
+      "cves_with_v31": 37597,
+      "v31_entries": 54850,
+      "header_totalResults": 39382,
+      "all_records_read": true,
+      "json_sha256": "abd65000e5b36189355a4d6db33790f96622c8ed9841d871e5f81a2573afcb44",
+      "seconds": 3.3
+    },
+    {
+      "file": "nvdcve-2.0-2025.json.gz",
+      "cve_records": 45545,
+      "cves_with_v31": 40738,
+      "v31_entries": 50779,
+      "header_totalResults": 45545,
+      "all_records_read": true,
+      "json_sha256": "2a21a05e808b11394c53a1f6c0787a8fcb9a37469abf20d1bc53a02463ddca95",
+      "seconds": 3.2
+    },
+    {
+      "file": "nvdcve-2.0-2026.json.gz",
+      "cve_records": 96560,
+      "cves_with_v31": 84639,
+      "v31_entries": 92584,
+      "header_totalResults": 96560,
+      "all_records_read": true,
+      "json_sha256": "ae963359222520bdf8b738eadcd7309c060e9eddc6d81c8782cb0c9442edd5ac",
+      "seconds": 5.4
+    }
+  ],
+  "seconds": 23.1
+}

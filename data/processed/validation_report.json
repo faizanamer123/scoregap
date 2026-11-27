@@ -1,0 +1,31 @@
+{
+  "passed": [
+    "hash of test_2026.jsonl matches manifest",
+    "hash of test_2026_ids.txt matches manifest",
+    "hash of train.jsonl matches manifest",
+    "hash of valid.jsonl matches manifest",
+    "hash of train_records.jsonl.gz matches manifest",
+    "hash of train_pool_records.jsonl.gz matches manifest",
+    "hash of valid_gen_records.jsonl matches manifest",
+    "hash of purged_train_ids.txt matches manifest",
+    "hash of test_similarity.jsonl matches manifest",
+    "system prompt unchanged since the split was made",
+    "no CVE id shared by training pool and test",
+    "no CVE id shared by validation and test",
+    "no CVE id shared by training pool and validation",
+    "training sample drawn from the purged pool",
+    "split sizes as recorded",
+    "all training rows published 2019-2024",
+    "all validation rows published 2025",
+    "all test rows published in 2026",
+    "every training CVE predates every test CVE",
+    "every label equals the nvd@nist.gov entry (0 mismatches)",
+    "vendor reference vectors never come from NIST",
+    "training targets equal NIST labels (0 mismatches)",
+    "validation uses the same system prompt",
+    "no training/validation prompt equals a test prompt",
+    "max TF-IDF cosine between any training-pool and test description = 0.884 (< 0.9)",
+    "no CVSS vector text left in any description (0 found)"
+  ],
+  "failed": []
+}

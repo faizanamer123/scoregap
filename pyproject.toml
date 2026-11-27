@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scoregap"
+version = "0.1.0"
+description = "Offline CVSS 3.1 + CWE drafting with a fine-tuned Qwen3 small model"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "scikit-learn>=1.4",
+  "pyyaml>=6",
+  "streamlit>=1.36",
+  "pandas>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "cvss>=3.2"]
+
+[project.scripts]
+scoregap = "scoregap.inference.predict:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+scoregap = ["knowledge/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

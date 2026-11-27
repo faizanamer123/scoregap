@@ -1,0 +1,102 @@
+{
+  "feeds": {
+    "2019": {
+      "year": 2019,
+      "file": "nvdcve-2.0-2019.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2019.json.gz",
+      "gz_bytes": 10203648,
+      "gz_sha256": "6280bafcc4dfa20d0f8ab0d32164a0243dcef1e208be37b8e7e3458ceac6ba10",
+      "json_sha256": "95c9b2799fee274af9672513912700ba10b2b29368ab0c44d0f39e44d8592527",
+      "meta_lastModifiedDate": "2026-11-21T03:03:55-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:03:54+00:00"
+    },
+    "2020": {
+      "year": 2020,
+      "file": "nvdcve-2.0-2020.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2020.json.gz",
+      "gz_bytes": 14018166,
+      "gz_sha256": "2022baff300120e3bde90a9377fdf4cf9c5de5a2001bbe9535b24840f56199b1",
+      "json_sha256": "a1ce99b84cd4fad5bf18f26e8ac102233e09f188ef9caf61f9cce50bc26e2f07",
+      "meta_lastModifiedDate": "2026-11-20T03:03:21-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:04:05+00:00"
+    },
+    "2021": {
+      "year": 2021,
+      "file": "nvdcve-2.0-2021.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2021.json.gz",
+      "gz_bytes": 16873023,
+      "gz_sha256": "baf3d8221614101df4120aa9e7c8668e0a542ce782e424eee961e159f51c2a65",
+      "json_sha256": "30401ac4674929c86564562bc2b23602c8946deabae42fb5975c708a091eedda",
+      "meta_lastModifiedDate": "2026-11-21T03:03:18-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:04:14+00:00"
+    },
+    "2022": {
+      "year": 2022,
+      "file": "nvdcve-2.0-2022.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2022.json.gz",
+      "gz_bytes": 18468418,
+      "gz_sha256": "bde06d31cb9fb70b21d9e1ebcfb54f8c4f4b8aeef03b10c9b9891f83c58dbdb3",
+      "json_sha256": "b78f74afca7503baace757d13e255286a84adfca4ccfc8d0969572afb9a5478f",
+      "meta_lastModifiedDate": "2026-11-24T03:02:44-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:04:26+00:00"
+    },
+    "2023": {
+      "year": 2023,
+      "file": "nvdcve-2.0-2023.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2023.json.gz",
+      "gz_bytes": 20330560,
+      "gz_sha256": "81698742eb564478e5b37768fb4cee6f1beb6f68a7fc3491960aba6983dfa2dc",
+      "json_sha256": "630218f7575ab939f1a267861f4b5cf88d868686cc292b19e1eb163c8a6eb032",
+      "meta_lastModifiedDate": "2026-11-24T03:02:20-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:04:38+00:00"
+    },
+    "2024": {
+      "year": 2024,
+      "file": "nvdcve-2.0-2024.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2024.json.gz",
+      "gz_bytes": 25178490,
+      "gz_sha256": "bcdaac3a25a55dbc2d07fdcbd34c0d70ce3638ed062203f05a73fdcad7d32d48",
+      "json_sha256": "abd65000e5b36189355a4d6db33790f96622c8ed9841d871e5f81a2573afcb44",
+      "meta_lastModifiedDate": "2026-11-24T03:01:52-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:04:52+00:00"
+    },
+    "2025": {
+      "year": 2025,
+      "file": "nvdcve-2.0-2025.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2025.json.gz",
+      "gz_bytes": 25917747,
+      "gz_sha256": "d3feaad6b6782ebfd6aa9d6704e2eba01a5b9e8f97547126b0eae568ec7552e5",
+      "json_sha256": "2a21a05e808b11394c53a1f6c0787a8fcb9a37469abf20d1bc53a02463ddca95",
+      "meta_lastModifiedDate": "2026-11-24T03:01:21-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": false,
+      "downloaded_at_utc": "2026-11-24T20:05:03+00:00"
+    },
+    "2026": {
+      "year": 2026,
+      "file": "nvdcve-2.0-2026.json.gz",
+      "url": "https://nvd.nist.gov/feeds/json/cve/2.0/nvdcve-2.0-2026.json.gz",
+      "gz_bytes": 48726418,
+      "gz_sha256": "2f3de233debfb4631eb284aa23af8b085e59bf2186dfbdaf4526ae0eeaa5e759",
+      "json_sha256": "ae963359222520bdf8b738eadcd7309c060e9eddc6d81c8782cb0c9442edd5ac",
+      "meta_lastModifiedDate": "2026-11-24T03:00:29-05:00",
+      "sha256_verified_against_meta": true,
+      "reused_existing_file": true,
+      "downloaded_at_utc": "2026-11-24T20:05:27+00:00"
+    }
+  },
+  "source": "NIST National Vulnerability Database, JSON 2.0 yearly data feeds",
+  "source_page": "https://nvd.nist.gov/vuln/data-feeds"
+}

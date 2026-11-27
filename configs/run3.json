@@ -1,0 +1,10 @@
+[
+ {"name": "r3a_1p7b_16bit_new80k", "model_id": "Qwen/Qwen3-1.7B", "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "load_in_4bit": false, "rank": 16, "alpha": 32, "lr": 2e-4, "epochs": 1, "batch": 8, "accum": 1, "max_seq": 1536,
+  "sources": ["A", "B", "C", "D"], "newest_first": true, "max_rows": 80000, "time_budget_hours": 10.0,
+  "fallback": {"name": "r3c_1p7b_4bit_new80k", "load_in_4bit": true}},
+ {"name": "r3b_4b_qlora_new30k", "model_id": "Qwen/Qwen3-4B", "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "load_in_4bit": true, "rank": 16, "alpha": 32, "lr": 2e-4, "epochs": 1, "batch": 8, "accum": 1, "max_seq": 1536,
+  "sources": ["A", "B", "C", "D"], "newest_first": true, "max_rows": 30000, "time_budget_hours": 10.0,
+  "fallback": {"name": "r3b2_4b_qlora_new30k_b4", "batch": 4, "accum": 2, "max_seq": 1024}}
+]

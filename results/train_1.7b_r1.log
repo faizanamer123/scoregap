@@ -1,0 +1,82 @@
+started 2026-11-25 02:44 PKT
+Loading configuration file configs/run_1.7b_r1.yaml
+Loading pretrained model
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmodels/mlx/base-1.7b-4bit[0m                                                                         [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 16[0m                                                                        [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mdata/processed/mlx[0m                                                                                [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 2.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m4 · 1,600[0m                                                                                         [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m1,024[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.579% (9.961M/1720.575M)
+  [1miter   train_loss     tok/s     tokens[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1116 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1236 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1090 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1601 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.461[0m    [38;5;244m109.50s[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1123 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  20[0m    [1;32m0.903 ▼[0m    [1m   24[0m    [38;5;244m  3.6k[0m
+  [38;5;244m  40[0m    [1;32m0.239 ▼[0m    [1m   30[0m    [38;5;244m  7.3k[0m
+  [38;5;244m  60[0m    [1;32m0.210 ▼[0m    [1m   32[0m    [38;5;244m 11.0k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1320 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  80[0m    [1;32m0.194 ▼[0m    [1m   30[0m    [38;5;244m 14.7k[0m
+  [38;5;244m 100[0m    [1;32m0.171 ▼[0m    [1m   29[0m    [38;5;244m 18.3k[0m
+  [1;32msave[0m  [38;5;244m0000100_adapters.safetensors[0m
+  [38;5;244m 120[0m    [1;32m0.154 ▼[0m    [1m   34[0m    [38;5;244m 22.0k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1399 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1075 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1189 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 140[0m    [1;32m0.148 ▼[0m    [1m   20[0m    [38;5;244m 25.6k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1460 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1309 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1114 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 160[0m    [1;32m0.143 ▼[0m    [1m   19[0m    [38;5;244m 29.1k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1237 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1336 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 180[0m    [1;33m0.148 ▲[0m    [1m   24[0m    [38;5;244m 32.7k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1553 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1328 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1350 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1075 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1035 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 200[0m    [1;35mval[0m [1m0.097[0m    [38;5;244m109.09s[0m
+  [38;5;244m 200[0m    [1;32m0.135 ▼[0m    [1m   26[0m    [38;5;244m 36.3k[0m
+  [1;32msave[0m  [38;5;244m0000200_adapters.safetensors[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1044 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 220[0m    [1;32m0.126 ▼[0m    [1m   24[0m    [38;5;244m 40.0k[0m
+  [38;5;244m 240[0m    [1;32m0.102 ▼[0m    [1m   32[0m    [38;5;244m 43.7k[0m
+  [38;5;244m 260[0m    [1;33m0.119 ▲[0m    [1m   26[0m    [38;5;244m 47.4k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1503 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 280[0m    [1;32m0.118 ▼[0m    [1m   15[0m    [38;5;244m 51.0k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1131 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 300[0m    [1;32m0.101 ▼[0m    [1m   10[0m    [38;5;244m 54.6k[0m
+  [1;32msave[0m  [38;5;244m0000300_adapters.safetensors[0m
+  [38;5;244m 320[0m    [1;33m0.105 ▲[0m    [1m   20[0m    [38;5;244m 58.3k[0m
+  [38;5;244m 340[0m    [1;33m0.118 ▲[0m    [1m   28[0m    [38;5;244m 62.0k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1391 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 360[0m    [1;32m0.096 ▼[0m    [1m   26[0m    [38;5;244m 65.6k[0m
+  [38;5;244m 380[0m    [1;32m0.095 ▼[0m    [1m   34[0m    [38;5;244m 69.3k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1148 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1168 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1550 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1287 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1164 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1263 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1131 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1054 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1053 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 400[0m    [1;35mval[0m [1m0.073[0m    [38;5;244m125.97s[0m
+  [38;5;244m 400[0m    [1;33m0.095 ▲[0m    [1m   25[0m    [38;5;244m 72.9k[0m
+  [1;32msave[0m  [38;5;244m0000400_adapters.safetensors[0m
+  [38;5;244m 420[0m    [1;33m0.117 ▲[0m    [1m   27[0m    [38;5;244m 76.6k[0m
+  [38;5;244m 440[0m    [1;32m0.105 ▼[0m    [1m   32[0m    [38;5;244m 80.3k[0m
+  [38;5;244m 460[0m    [1;33m0.105 ▲[0m    [1m   31[0m    [38;5;244m 84.0k[0m
+  [38;5;244m 480[0m    [1;32m0.104 ▼[0m    [1m   27[0m    [38;5;244m 87.7k[0m
+  [38;5;244m 500[0m    [1;33m0.110 ▲[0m    [1m   31[0m    [38;5;244m 91.3k[0m
+  [1;32msave[0m  [38;5;244m0000500_adapters.safetensors[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1342 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m 520[0m    [1;32m0.104 ▼[0m    [1m   27[0m    [38;5;244m 95.0k[0m

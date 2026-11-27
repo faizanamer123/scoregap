@@ -1,0 +1,49 @@
+started 2026-11-25 02:26 PKT
+Loading configuration file configs/run_1.7b_r1.yaml
+Loading pretrained model
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmodels/mlx/base-1.7b-4bit[0m                                                                         [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · 16 layers · rank 16[0m                                                                        [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mdata/processed/mlx[0m                                                                                [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 2.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 800[0m                                                                                           [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m1,024[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 0.579% (9.961M/1720.575M)
+  [1miter   train_loss     tok/s     tokens[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1274 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1287 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1551 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1259 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1402 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1144 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.452[0m    [38;5;244m173.58s[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1084 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  10[0m    [1;32m0.887 ▼[0m    [1m   19[0m    [38;5;244m  3.6k[0m
+  [38;5;244m  20[0m    [1;32m0.278 ▼[0m    [1m   27[0m    [38;5;244m  7.3k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1345 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1081 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  30[0m    [1;32m0.206 ▼[0m    [1m   20[0m    [38;5;244m 10.9k[0m
+  [38;5;244m  40[0m    [1;32m0.190 ▼[0m    [1m   31[0m    [38;5;244m 14.6k[0m
+  [38;5;244m  50[0m    [1;32m0.168 ▼[0m    [1m   27[0m    [38;5;244m 18.3k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1093 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1468 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1140 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1408 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[1;34mtrain[0m [34m██[0m[38;5;244m░░░░░░░░░░░░░░░░░░░░░░░░░░░░[0m [1;34m  7%[0m [38;5;244m·[0m [1;34m   54[0m[38;5;244m/800[0m
+Traceback (most recent call last):
+  File "/Volumes/Projects/Hackathon/scoregap/.venv-mlx/bin/mlx_lm.lora", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/Volumes/Projects/Hackathon/scoregap/.venv-mlx/lib/python3.12/site-packages/mlx_lm/lora.py", line 392, in main
+    run(types.SimpleNamespace(**args))
+  File "/Volumes/Projects/Hackathon/scoregap/.venv-mlx/lib/python3.12/site-packages/mlx_lm/lora.py", line 364, in run
+    train_model(args, model, train_set, valid_set, training_callback)
+  File "/Volumes/Projects/Hackathon/scoregap/.venv-mlx/lib/python3.12/site-packages/mlx_lm/lora.py", line 306, in train_model
+    train(
+  File "/Volumes/Projects/Hackathon/scoregap/.venv-mlx/lib/python3.12/site-packages/mlx_lm/tuner/trainer.py", line 331, in train
+    mx.eval(state, losses, n_tokens, grad_accum)
+RuntimeError: [METAL] Command buffer execution failed: Insufficient Memory (00000008:kIOGPUCommandBufferCallbackErrorOutOfMemory).
+finished 2026-11-25 02:44 PKT exit 0

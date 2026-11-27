@@ -1,0 +1,68 @@
+{
+  "created_utc": "2026-11-25T13:42:46+00:00",
+  "seed": 42,
+  "purge_threshold_cosine": 0.9,
+  "stats": {
+    "A": {
+      "existing_pool": 88947,
+      "after_validation_exclusion": 88940,
+      "final": 88940
+    },
+    "B": {
+      "candidates": 19717,
+      "exact_duplicates_dropped": 1531,
+      "near_duplicates_purged": 55,
+      "final": 18131
+    },
+    "C": {
+      "candidates": 7481,
+      "exact_duplicates_dropped": 95,
+      "near_duplicates_purged": 115,
+      "final": 7271
+    },
+    "D": {
+      "candidates": 6889,
+      "exact_duplicates_dropped": 284,
+      "near_duplicates_purged": 196,
+      "final": 6409
+    }
+  },
+  "rows_by_source_and_year": {
+    "A": {
+      "2019": 6874,
+      "2023": 17912,
+      "2021": 15345,
+      "2022": 18813,
+      "2020": 14593,
+      "2024": 15403
+    },
+    "B": {
+      "2023": 6524,
+      "2024": 6540,
+      "2022": 2855,
+      "2021": 1833,
+      "2020": 379
+    },
+    "C": {
+      "2025": 7271
+    },
+    "D": {
+      "2025": 6409
+    }
+  },
+  "train_rows": 120751,
+  "cwe_source_counts": {
+    "nist": 96211,
+    "cna": 23267,
+    "none": 1273
+  },
+  "valid_nocwe": 1000,
+  "valid_cwe_records": 1027,
+  "files": {
+    "train_all.jsonl": "eee6ece17492ec1324cc3b3cba77272c3d236a5b3f8a56ba7ba23f37c83d35ca",
+    "valid.jsonl": "94c35b9c3da8411d7eba57291b1502b81c16b1f491c06c033ea9fbcb95797df5",
+    "valid_cwe_records.jsonl": "fa7266576de2aec2f4481369ce1db8a312f4823dbecda04d5c654bc84738d090",
+    "valid_nocwe.jsonl": "ac52eadb2c59c6626d630a4d081d14552e8346caa1e03ed25d2f1f85a52bef2b",
+    "valid_nocwe_records.jsonl": "60da7b07ca3c2811f8292bdb00fd8a8f6dca7ff8242b1393c94d275a7b22a927"
+  }
+}

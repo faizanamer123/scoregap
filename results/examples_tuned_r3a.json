@@ -1,0 +1,67 @@
+[
+  {
+    "id": "CVE-2026-22690",
+    "prompt": "Vulnerability description:\npypdf is a free and open-source pure-python PDF library. Prior to version 6.6.0, pypdf has possible long runtimes for missing /Root object with large /Size values. An attacker who uses this vulnerability can craft a PDF which leads to possibly long runtimes for actually invalid files. This can be achieved by omitting the /Root entry in the trailer, while using a rather large /Size value. Only the non-strict reading mode is affected. This issue has been patched in version 6.6.0.",
+    "nist_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L",
+    "nist_score": 5.3,
+    "nist_severity": "MEDIUM",
+    "nist_cwes": [],
+    "base_raw": "{\n  \"vector\": \"CVSS:3.1/AV:N/AC:L/PR:NORMAL/UI:N/ S:U/C:H/I:N/A:N\",\n  \"cwe\": \"CWE-2023-34224\"\n}",
+    "base_summary": "no valid vector",
+    "tuned_raw": "{\"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H\", \"cwe\": \"CWE-400\"}",
+    "tuned_summary": "7.5 HIGH, 7/8 metrics match NIST",
+    "tuned_exact": false
+  },
+  {
+    "id": "CVE-2026-24502",
+    "prompt": "Vulnerability description:\nDell Command | Intel vPro Out of Band, versions prior to 4.7.0, contain an Uncontrolled Search Path Element vulnerability. A low privileged attacker with local access could potentially exploit this vulnerability, leading to Elevation of privileges.",
+    "nist_vector": "CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "nist_score": 7.8,
+    "nist_severity": "HIGH",
+    "nist_cwes": [],
+    "base_raw": "{\n  \"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N\",\n  \"cwe\": \"CWE-223\"\n}",
+    "base_summary": "7.5 HIGH, 4/8 metrics match NIST",
+    "tuned_raw": "{\"vector\": \"CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H\", \"cwe\": \"CWE-427\"}",
+    "tuned_summary": "7.8 HIGH, 8/8 metrics match NIST",
+    "tuned_exact": true
+  },
+  {
+    "id": "CVE-2026-49200",
+    "prompt": "Vulnerability description:\nThe acer_cgi.log file in the device firmware is accessible without authentication via the web interface. This file contains cleartext login credentials (for web and Telnet), leading to unauthorized system access.",
+    "nist_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "nist_score": 9.8,
+    "nist_severity": "CRITICAL",
+    "nist_cwes": [],
+    "base_raw": "{\n  \"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N\",\n  \"cwe\": \"CWE-229\"\n}",
+    "base_summary": "7.5 HIGH, 6/8 metrics match NIST",
+    "tuned_raw": "{\"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H\", \"cwe\": \"CWE-312\"}",
+    "tuned_summary": "9.8 CRITICAL, 8/8 metrics match NIST",
+    "tuned_exact": true
+  },
+  {
+    "id": "CVE-2026-59275",
+    "prompt": "Vulnerability description:\nA single hostile AMQP message can terminate the entire consumer JVM (System.exit(99)), not just the listener thread \u2014 full availability loss for every workload co-located in that process.\nSpring AMQP 4.1.0\nSpring AMQP 4.0.0 - 4.0.4\nSpring AMQP 3.2.0 - 3.2.12\nSpring AMQP 2.4.18 and earlier",
+    "nist_vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H",
+    "nist_score": 4.9,
+    "nist_severity": "MEDIUM",
+    "nist_cwes": [],
+    "base_raw": "{\n  \"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N\",\n  \"cwe\": \"CWE-226\"\n}",
+    "base_summary": "7.5 HIGH, 5/8 metrics match NIST",
+    "tuned_raw": "{\"vector\": \"CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H\", \"cwe\": \"CWE-476\"}",
+    "tuned_summary": "7.5 HIGH, 7/8 metrics match NIST",
+    "tuned_exact": false
+  },
+  {
+    "id": "CVE-2026-70355",
+    "prompt": "Vulnerability description:\nImproper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+    "nist_vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:N",
+    "nist_score": 8.7,
+    "nist_severity": "HIGH",
+    "nist_cwes": [],
+    "base_raw": "{\n  \"vector\": \"CVSS:3.1/AV:N/AC:L/PR:NORMAL/UI:NEED/ S:LOW/C:HIGH/I:LOW/A:HIGH\",\n  \"cwe\": \"CWE-2014-3006\"\n}",
+    "base_summary": "no valid vector",
+    "tuned_raw": "{\"vector\": \"CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:H/I:H/A:H\", \"cwe\": \"CWE-79\"}",
+    "tuned_summary": "9.0 CRITICAL, 7/8 metrics match NIST",
+    "tuned_exact": false
+  }
+]

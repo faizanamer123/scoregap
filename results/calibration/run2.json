@@ -1,0 +1,492 @@
+{
+  "name": "run2",
+  "gguf": "models/gguf/scoregap-1.7b-q4_k_m.gguf",
+  "rows": 2027,
+  "reliability": {
+    "AV": {
+      "n": 2027,
+      "ece": 0.0116,
+      "bins": [
+        {
+          "bin": "0.00-0.50",
+          "n": 15,
+          "mean_conf": 0.4765,
+          "accuracy": 0.2667
+        },
+        {
+          "bin": "0.50-0.70",
+          "n": 107,
+          "mean_conf": 0.6044,
+          "accuracy": 0.6355
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 80,
+          "mean_conf": 0.7507,
+          "accuracy": 0.75
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 120,
+          "mean_conf": 0.8591,
+          "accuracy": 0.875
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 126,
+          "mean_conf": 0.9274,
+          "accuracy": 0.9524
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 457,
+          "mean_conf": 0.9769,
+          "accuracy": 0.9934
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 1122,
+          "mean_conf": 0.9961,
+          "accuracy": 1.0
+        }
+      ]
+    },
+    "AC": {
+      "n": 2027,
+      "ece": 0.0151,
+      "bins": [
+        {
+          "bin": "0.50-0.70",
+          "n": 17,
+          "mean_conf": 0.6202,
+          "accuracy": 0.4706
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 26,
+          "mean_conf": 0.7494,
+          "accuracy": 0.5769
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 45,
+          "mean_conf": 0.8622,
+          "accuracy": 0.8444
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 147,
+          "mean_conf": 0.9318,
+          "accuracy": 0.932
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 1301,
+          "mean_conf": 0.9776,
+          "accuracy": 0.9939
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 491,
+          "mean_conf": 0.9947,
+          "accuracy": 0.998
+        }
+      ]
+    },
+    "PR": {
+      "n": 2027,
+      "ece": 0.0303,
+      "bins": [
+        {
+          "bin": "0.00-0.50",
+          "n": 32,
+          "mean_conf": 0.4705,
+          "accuracy": 0.4375
+        },
+        {
+          "bin": "0.50-0.70",
+          "n": 570,
+          "mean_conf": 0.6174,
+          "accuracy": 0.6228
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 248,
+          "mean_conf": 0.7471,
+          "accuracy": 0.6774
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 230,
+          "mean_conf": 0.8498,
+          "accuracy": 0.7217
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 141,
+          "mean_conf": 0.9261,
+          "accuracy": 0.8794
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 444,
+          "mean_conf": 0.9766,
+          "accuracy": 0.982
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 362,
+          "mean_conf": 0.9929,
+          "accuracy": 0.9972
+        }
+      ]
+    },
+    "UI": {
+      "n": 2027,
+      "ece": 0.0375,
+      "bins": [
+        {
+          "bin": "0.99-1.00",
+          "n": 2027,
+          "mean_conf": 1.0,
+          "accuracy": 0.9625
+        }
+      ]
+    },
+    "S": {
+      "n": 2027,
+      "ece": 0.0266,
+      "bins": [
+        {
+          "bin": "0.99-1.00",
+          "n": 2027,
+          "mean_conf": 1.0,
+          "accuracy": 0.9734
+        }
+      ]
+    },
+    "C": {
+      "n": 2027,
+      "ece": 0.0112,
+      "bins": [
+        {
+          "bin": "0.00-0.50",
+          "n": 22,
+          "mean_conf": 0.4678,
+          "accuracy": 0.4545
+        },
+        {
+          "bin": "0.50-0.70",
+          "n": 208,
+          "mean_conf": 0.6131,
+          "accuracy": 0.6106
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 166,
+          "mean_conf": 0.7515,
+          "accuracy": 0.7229
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 274,
+          "mean_conf": 0.8587,
+          "accuracy": 0.8212
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 400,
+          "mean_conf": 0.9294,
+          "accuracy": 0.93
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 663,
+          "mean_conf": 0.9738,
+          "accuracy": 0.9638
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 294,
+          "mean_conf": 0.9932,
+          "accuracy": 0.9932
+        }
+      ]
+    },
+    "I": {
+      "n": 2027,
+      "ece": 0.0548,
+      "bins": [
+        {
+          "bin": "0.00-0.50",
+          "n": 13,
+          "mean_conf": 0.4668,
+          "accuracy": 0.5385
+        },
+        {
+          "bin": "0.50-0.70",
+          "n": 130,
+          "mean_conf": 0.6022,
+          "accuracy": 0.5846
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 104,
+          "mean_conf": 0.7566,
+          "accuracy": 0.5769
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 147,
+          "mean_conf": 0.8547,
+          "accuracy": 0.7143
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 159,
+          "mean_conf": 0.9278,
+          "accuracy": 0.8176
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 688,
+          "mean_conf": 0.9732,
+          "accuracy": 0.923
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 786,
+          "mean_conf": 0.9969,
+          "accuracy": 0.9758
+        }
+      ]
+    },
+    "A": {
+      "n": 2027,
+      "ece": 0.0656,
+      "bins": [
+        {
+          "bin": "0.50-0.70",
+          "n": 36,
+          "mean_conf": 0.6207,
+          "accuracy": 0.5
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 25,
+          "mean_conf": 0.7617,
+          "accuracy": 0.68
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 114,
+          "mean_conf": 0.8641,
+          "accuracy": 0.7544
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 199,
+          "mean_conf": 0.9288,
+          "accuracy": 0.8643
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 584,
+          "mean_conf": 0.9777,
+          "accuracy": 0.8955
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 1069,
+          "mean_conf": 0.9975,
+          "accuracy": 0.9476
+        }
+      ]
+    },
+    "all": {
+      "n": 16216,
+      "ece": 0.0253,
+      "bins": [
+        {
+          "bin": "0.00-0.50",
+          "n": 82,
+          "mean_conf": 0.4703,
+          "accuracy": 0.4268
+        },
+        {
+          "bin": "0.50-0.70",
+          "n": 1068,
+          "mean_conf": 0.6136,
+          "accuracy": 0.6105
+        },
+        {
+          "bin": "0.70-0.80",
+          "n": 649,
+          "mean_conf": 0.7509,
+          "accuracy": 0.678
+        },
+        {
+          "bin": "0.80-0.90",
+          "n": 930,
+          "mean_conf": 0.8567,
+          "accuracy": 0.7796
+        },
+        {
+          "bin": "0.90-0.95",
+          "n": 1172,
+          "mean_conf": 0.9288,
+          "accuracy": 0.9002
+        },
+        {
+          "bin": "0.95-0.99",
+          "n": 4137,
+          "mean_conf": 0.9761,
+          "accuracy": 0.962
+        },
+        {
+          "bin": "0.99-1.00",
+          "n": 8178,
+          "mean_conf": 0.998,
+          "accuracy": 0.9744
+        }
+      ]
+    }
+  },
+  "selective": [
+    {
+      "threshold": 0.0,
+      "cwe": {
+        "coverage": 1.0,
+        "n": 1027,
+        "exact": 0.6796,
+        "severity": 0.7712
+      },
+      "nocwe": {
+        "coverage": 1.0,
+        "n": 1000,
+        "exact": 0.536,
+        "severity": 0.709
+      },
+      "test_mix": {
+        "coverage": 1.0,
+        "exact": 0.5748,
+        "severity": 0.7258
+      }
+    },
+    {
+      "threshold": 0.5,
+      "cwe": {
+        "coverage": 0.9766,
+        "n": 1003,
+        "exact": 0.6919,
+        "severity": 0.7777
+      },
+      "nocwe": {
+        "coverage": 0.943,
+        "n": 943,
+        "exact": 0.5514,
+        "severity": 0.7169
+      },
+      "test_mix": {
+        "coverage": 0.9521,
+        "exact": 0.5893,
+        "severity": 0.7333
+      }
+    },
+    {
+      "threshold": 0.7,
+      "cwe": {
+        "coverage": 0.5871,
+        "n": 603,
+        "exact": 0.7927,
+        "severity": 0.8574
+      },
+      "nocwe": {
+        "coverage": 0.458,
+        "n": 458,
+        "exact": 0.6725,
+        "severity": 0.8166
+      },
+      "test_mix": {
+        "coverage": 0.4929,
+        "exact": 0.705,
+        "severity": 0.8276
+      }
+    },
+    {
+      "threshold": 0.8,
+      "cwe": {
+        "coverage": 0.407,
+        "n": 418,
+        "exact": 0.8684,
+        "severity": 0.9019
+      },
+      "nocwe": {
+        "coverage": 0.286,
+        "n": 286,
+        "exact": 0.7483,
+        "severity": 0.8881
+      },
+      "test_mix": {
+        "coverage": 0.3187,
+        "exact": 0.7807,
+        "severity": 0.8918
+      }
+    },
+    {
+      "threshold": 0.9,
+      "cwe": {
+        "coverage": 0.2366,
+        "n": 243,
+        "exact": 0.9012,
+        "severity": 0.9218
+      },
+      "nocwe": {
+        "coverage": 0.143,
+        "n": 143,
+        "exact": 0.8881,
+        "severity": 0.972
+      },
+      "test_mix": {
+        "coverage": 0.1683,
+        "exact": 0.8916,
+        "severity": 0.9584
+      }
+    },
+    {
+      "threshold": 0.95,
+      "cwe": {
+        "coverage": 0.112,
+        "n": 115,
+        "exact": 0.9478,
+        "severity": 0.9565
+      },
+      "nocwe": {
+        "coverage": 0.083,
+        "n": 83,
+        "exact": 0.9518,
+        "severity": 0.988
+      },
+      "test_mix": {
+        "coverage": 0.0908,
+        "exact": 0.9507,
+        "severity": 0.9795
+      }
+    },
+    {
+      "threshold": 0.99,
+      "cwe": {
+        "coverage": 0.001,
+        "n": 1,
+        "exact": 1.0,
+        "severity": 1.0
+      },
+      "nocwe": {
+        "coverage": 0.0,
+        "n": 0,
+        "exact": null,
+        "severity": null
+      }
+    }
+  ]
+}

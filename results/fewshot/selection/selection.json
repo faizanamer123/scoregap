@@ -1,0 +1,30 @@
+{
+  "validation_rows": 300,
+  "results": {
+    "static_k4": {
+      "mean_metric_accuracy": 0.7304166666666667,
+      "exact_vector_accuracy": 0.16333333333333333,
+      "severity_accuracy": 0.32,
+      "valid_vector_rate": 0.9966666666666667
+    },
+    "static_k8": {
+      "mean_metric_accuracy": 0.6270833333333333,
+      "exact_vector_accuracy": 0.11666666666666667,
+      "severity_accuracy": 0.32666666666666666,
+      "valid_vector_rate": 0.9666666666666667
+    },
+    "static_k12": {
+      "mean_metric_accuracy": 0.61,
+      "exact_vector_accuracy": 0.21333333333333335,
+      "severity_accuracy": 0.27666666666666667,
+      "valid_vector_rate": 0.86
+    },
+    "retrieval_k8": {
+      "mean_metric_accuracy": 0.78,
+      "exact_vector_accuracy": 0.4066666666666667,
+      "severity_accuracy": 0.5566666666666666,
+      "valid_vector_rate": 0.91
+    }
+  },
+  "chosen_static": "static_k4"
+}

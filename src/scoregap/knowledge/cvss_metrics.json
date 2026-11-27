@@ -1,0 +1,72 @@
+{
+  "AV": {
+    "name": "Attack Vector",
+    "question": "How close to the vulnerable system does an attacker need to be?",
+    "values": {
+      "N": {"label": "Network", "explanation": "The attacker can exploit it remotely over a network, potentially from anywhere on the Internet."},
+      "A": {"label": "Adjacent", "explanation": "The attacker must be on the same local or otherwise restricted network, such as the same Wi-Fi, Bluetooth range, subnet or VPN zone."},
+      "L": {"label": "Local", "explanation": "The attacker needs a login or shell on the machine, or must trick a user into opening something such as a malicious file."},
+      "P": {"label": "Physical", "explanation": "The attacker has to physically touch or plug something into the device."}
+    }
+  },
+  "AC": {
+    "name": "Attack Complexity",
+    "question": "Can the attacker succeed reliably, or do conditions outside their control have to line up?",
+    "values": {
+      "L": {"label": "Low", "explanation": "No special circumstances are needed, so the attack works repeatably whenever the attacker tries it."},
+      "H": {"label": "High", "explanation": "Success depends on things the attacker cannot simply control, such as winning a timing race, learning a secret about the target, or intercepting traffic between other parties."}
+    }
+  },
+  "PR": {
+    "name": "Privileges Required",
+    "question": "What level of access must the attacker already have before attacking?",
+    "values": {
+      "N": {"label": "None", "explanation": "The attacker needs no account or prior access at all."},
+      "L": {"label": "Low", "explanation": "The attacker needs an ordinary user account or similar basic access."},
+      "H": {"label": "High", "explanation": "The attacker needs administrator-level or similarly powerful access to the affected component."}
+    }
+  },
+  "UI": {
+    "name": "User Interaction",
+    "question": "Does someone other than the attacker have to do something, such as click a link or open a file, for the attack to work?",
+    "values": {
+      "N": {"label": "None", "explanation": "The attacker can carry out the attack entirely alone, without anyone else's help."},
+      "R": {"label": "Required", "explanation": "A victim must take some action, such as clicking a link, opening a file or visiting a page, before the attack succeeds."}
+    }
+  },
+  "S": {
+    "name": "Scope",
+    "question": "Can the damage spread beyond the vulnerable component to things protected by a different security boundary?",
+    "values": {
+      "U": {"label": "Unchanged", "explanation": "The impact stays within the vulnerable component and whatever is governed by the same security controls."},
+      "C": {"label": "Changed", "explanation": "The impact crosses a security boundary, for example from a website into its visitors' browsers or from a virtual machine into its host."}
+    }
+  },
+  "C": {
+    "name": "Confidentiality",
+    "question": "How much information can the attacker read that they should not be able to see?",
+    "values": {
+      "H": {"label": "High", "explanation": "The attacker can read everything in the affected component, or some secret that is seriously damaging on its own, such as an administrator password or a private key."},
+      "L": {"label": "Low", "explanation": "The attacker can read some restricted information, but cannot choose what, or what leaks is of limited harm."},
+      "N": {"label": "None", "explanation": "No information is exposed to the attacker."}
+    }
+  },
+  "I": {
+    "name": "Integrity",
+    "question": "How much can the attacker change or tamper with data or files they should not be able to modify?",
+    "values": {
+      "H": {"label": "High", "explanation": "The attacker can modify anything in the affected component, or some data whose alteration causes direct, serious harm."},
+      "L": {"label": "Low", "explanation": "The attacker can modify some data, but only to a limited extent or without control over the consequences."},
+      "N": {"label": "None", "explanation": "The attacker cannot modify anything they should not."}
+    }
+  },
+  "A": {
+    "name": "Availability",
+    "question": "How badly can the attacker disrupt the service or system so that legitimate users cannot use it?",
+    "values": {
+      "H": {"label": "High", "explanation": "The attacker can completely shut out legitimate users, during the attack or permanently, or cause a partial outage with serious consequences."},
+      "L": {"label": "Low", "explanation": "The attacker can slow the service down or interrupt it at times, but cannot fully deny it to users."},
+      "N": {"label": "None", "explanation": "The service keeps working normally."}
+    }
+  }
+}

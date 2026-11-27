@@ -1,0 +1,51 @@
+    fit AV C=1.0 lbfgs: valid acc 0.978, 70 iter, 14s
+    fit AV C=4.0 lbfgs: valid acc 0.980, 118 iter, 24s
+    fit AC C=1.0 lbfgs: valid acc 0.970, 34 iter, 1s
+    fit AC C=4.0 lbfgs: valid acc 0.972, 30 iter, 1s
+    fit AC C=16.0 lbfgs: valid acc 0.975, 51 iter, 2s
+    fit AV C=16.0 lbfgs: valid acc 0.983, 78 iter, 15s
+    fit PR C=1.0 lbfgs: valid acc 0.886, 126 iter, 21s
+    fit PR C=4.0 lbfgs: valid acc 0.892, 150 iter, 24s
+    fit UI C=1.0 lbfgs: valid acc 0.976, 45 iter, 2s
+    fit UI C=4.0 lbfgs: valid acc 0.979, 43 iter, 2s
+    fit UI C=16.0 lbfgs: valid acc 0.981, 65 iter, 3s
+    fit S C=1.0 lbfgs: valid acc 0.993, 40 iter, 2s
+    fit S C=4.0 lbfgs: valid acc 0.993, 55 iter, 2s
+    fit S C=16.0 lbfgs: valid acc 0.992, 54 iter, 2s
+    fit C C=1.0 lbfgs: valid acc 0.881, 96 iter, 15s
+    fit PR C=16.0 lbfgs: valid acc 0.885, 224 iter, 36s
+    fit C C=4.0 lbfgs: valid acc 0.892, 152 iter, 24s
+    fit C C=16.0 lbfgs: valid acc 0.888, 163 iter, 26s
+    fit I C=1.0 lbfgs: valid acc 0.889, 82 iter, 13s
+    fit I C=4.0 lbfgs: valid acc 0.892, 154 iter, 24s
+    fit I C=16.0 lbfgs: valid acc 0.895, 194 iter, 29s
+    fit A C=1.0 lbfgs: valid acc 0.955, 97 iter, 15s
+    fit A C=4.0 lbfgs: valid acc 0.958, 142 iter, 20s
+    fit A C=16.0 lbfgs: valid acc 0.951, 154 iter, 22s
+    fit CWE C=1.0 saga: valid acc 0.769, 19 iter, 73s
+    fit CWE C=4.0 saga: valid acc 0.785, 32 iter, 117s
+    fit CWE C=16.0 saga: valid acc 0.783, 98 iter, 346s
+  tfidf_r3_new80k AV: C=16.0 valid acc=0.983
+  tfidf_r3_new80k AC: C=16.0 valid acc=0.975
+  tfidf_r3_new80k PR: C=4.0 valid acc=0.892
+  tfidf_r3_new80k UI: C=16.0 valid acc=0.981
+  tfidf_r3_new80k S: C=1.0 valid acc=0.993
+  tfidf_r3_new80k C: C=4.0 valid acc=0.892
+  tfidf_r3_new80k I: C=16.0 valid acc=0.895
+  tfidf_r3_new80k A: C=4.0 valid acc=0.958
+  tfidf_r3_new80k CWE: C=4.0 valid acc=0.785
+{
+ "tfidf_train20k": {
+  "n_train": 20000,
+  "features": 82243,
+  "seconds": 279.1
+ },
+ "tfidf_r3_new80k": {
+  "n_train": 80000,
+  "features": 275271,
+  "min_cwe": 5,
+  "cwe_solver": "saga",
+  "max_iter": 500,
+  "seconds": 716.4
+ }
+}

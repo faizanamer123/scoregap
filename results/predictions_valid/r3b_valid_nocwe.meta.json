@@ -1,0 +1,29 @@
+{
+  "name": "r3b_valid_nocwe",
+  "gguf": "models/gguf/scoregap-4b-r3b-q4_k_m.gguf",
+  "gguf_sha256": "003368acb5ea7fa0dc8b722de7e88672fe823b3567e73b05e0d066514d47c447",
+  "records": "data/processed/run3/valid_nocwe_records.jsonl",
+  "records_sha256": "60da7b07ca3c2811f8292bdb00fd8a8f6dca7ff8242b1393c94d275a7b22a927",
+  "n_rows": 1000,
+  "few_shot_ids": [],
+  "few_shot_k": 0,
+  "retrieval_k": null,
+  "system_prompt_sha256": "594576bf20caaa83d19ab8e5f1f46870ec025eb7ef647719cc900749a4eaae22",
+  "decoding": {
+    "temperature": 0,
+    "top_k": 1,
+    "max_tokens": 96,
+    "thinking": false,
+    "grammar": false,
+    "grammar_sha256": null
+  },
+  "server": {
+    "ctx": 16384,
+    "parallel": 8,
+    "gpu_layers": 99,
+    "threads": null
+  },
+  "llama_cpp_version": "version: 1.0.0 (build 12359, commit b1b770d90)",
+  "seconds_this_run": 856.3,
+  "rows_this_run": 1000
+}

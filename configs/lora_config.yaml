@@ -1,0 +1,13 @@
+# ScoreGap LoRA settings for mlx_lm.lora (Apple Silicon path).
+# Mirrors the finetune-anywhere defaults (rank 16, alpha 32 -> scale 2.0, lr 2e-4, seed 42).
+# Paths, iteration count and layer count are passed on the command line; see EXPERIMENT_LOG.md for each run.
+fine_tune_type: lora
+lora_parameters:
+  rank: 16
+  scale: 2.0        # = alpha / rank with alpha 32, as in the Unsloth notebook
+  dropout: 0.0
+learning_rate: 2.0e-4
+batch_size: 8
+max_seq_length: 1024
+mask_prompt: true   # loss only on the JSON answer, not on the system prompt or description
+seed: 42

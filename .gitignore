@@ -1,0 +1,36 @@
+# Python environments (main, MLX training, GGUF conversion)
+.venv/
+.venv-*/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+
+# raw NVD feeds are re-downloadable (see data/README.md); never commit them
+data/raw/*
+!data/raw/manifest.json
+# large generated tables; the frozen test set, its ids and the manifests ARE committed
+data/processed/*.jsonl
+data/processed/*.jsonl.gz
+data/processed/*.sqlite
+data/processed/colab/
+data/processed/mlx/
+data/processed/run3/*
+!data/processed/run3/manifest.json
+!data/processed/test_2026.jsonl
+!data/processed/test_2026_ids.txt
+
+# model weights, merged checkpoints, adapters and tokenizer copies never go to git (they are on the model hub)
+models/
+*.gguf
+*.safetensors
+*.bin
+*.zip
+outputs/
+
+# llama-server logs are bulky and machine-specific; the prediction files themselves are committed
+results/**/*.server.log
+results/raw/*.jsonl
+!results/raw/.gitkeep
+release/
+results/download_*.log

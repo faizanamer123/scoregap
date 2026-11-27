@@ -1,0 +1,83 @@
+{
+  "name": "run2_q4km",
+  "gguf": "models/gguf/scoregap-1.7b-q4_k_m.gguf",
+  "gguf_bytes": 1107408832,
+  "machine": {
+    "cpu": "Apple M1 Pro",
+    "memory_gb": 16.0,
+    "macos": "26.3.1",
+    "llama_server": []
+  },
+  "records": "/Volumes/Projects/Hackathon/scoregap/data/processed/run3/valid_nocwe_records.jsonl",
+  "when": "2026-11-25 20:38:58 PKT",
+  "metal_single": {
+    "gpu_layers": 99,
+    "parallel": 1,
+    "cold_start_s": 1.53,
+    "memory_after_load": {
+      "rss_mb": 1621.7,
+      "phys_footprint_mb": 533.0
+    },
+    "sequential": {
+      "n": 40,
+      "latency_median_s": 0.893,
+      "latency_p90_s": 0.977,
+      "prompt_tokens_mean": 250.6,
+      "prompt_tokens_per_s": 895.2,
+      "gen_tokens_mean": 43.5,
+      "gen_tokens_per_s": 70.9
+    },
+    "memory_peak_seen": {
+      "rss_mb": 1601.7,
+      "phys_footprint_mb": 546.0
+    }
+  },
+  "metal_batch8": {
+    "gpu_layers": 99,
+    "parallel": 8,
+    "cold_start_s": 2.02,
+    "memory_after_load": {
+      "rss_mb": 4701.5,
+      "phys_footprint_mb": 3679.0
+    },
+    "batch": {
+      "n": 160,
+      "wall_s": 77.64,
+      "cves_per_s": 2.06,
+      "latency_median_s": 3.861,
+      "latency_p90_s": 4.315
+    },
+    "memory_peak_seen": {
+      "rss_mb": 4909.4,
+      "phys_footprint_mb": 6782.0
+    }
+  },
+  "cpu_single": {
+    "gpu_layers": 0,
+    "parallel": 1,
+    "cold_start_s": 2.53,
+    "memory_after_load": {
+      "rss_mb": 2682.1,
+      "phys_footprint_mb": 1563.0
+    },
+    "sequential": {
+      "n": 15,
+      "latency_median_s": 2.539,
+      "latency_p90_s": 2.745,
+      "prompt_tokens_mean": 253.9,
+      "prompt_tokens_per_s": 161.9,
+      "gen_tokens_mean": 43.5,
+      "gen_tokens_per_s": 44.9
+    },
+    "memory_peak_seen": {
+      "rss_mb": 2716.1,
+      "phys_footprint_mb": 1597.0
+    }
+  },
+  "app_predict": {
+    "cold_start_s": 1.01,
+    "n": 20,
+    "latency_median_s": 0.681,
+    "latency_p90_s": 0.767
+  }
+}

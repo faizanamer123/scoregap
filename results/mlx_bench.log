@@ -1,0 +1,24 @@
+Loading configuration file configs/lora_config.yaml
+Loading pretrained model
+Loading datasets
+Training
+[34m╭─[0m[34m [0m[1;35mmlx_lm.lora[0m[34m [0m[34m───────────────────────────────────────────────────────────────────────────────────────────────────────[0m[34m─╮[0m
+[34m│[0m    [39mmodel        [0m   [1mmodels/mlx/base-1.7b-4bit[0m                                                                         [34m│[0m
+[34m│[0m    [39mtype         [0m   [1mlora · -1 layers · rank 16[0m                                                                        [34m│[0m
+[34m│[0m    [39mdataset      [0m   [1mdata/processed/mlx[0m                                                                                [34m│[0m
+[34m│[0m    [39moptimizer    [0m   [1madam · lr 2.0e-04[0m                                                                                 [34m│[0m
+[34m│[0m    [39mbatch · iters[0m   [1m8 · 30[0m                                                                                            [34m│[0m
+[34m│[0m    [39mmax seq      [0m   [1m1,024[0m                                                                                             [34m│[0m
+[34m╰──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────╯[0m
+Trainable parameters: 1.013% (17.433M/1720.575M)
+  [1miter   train_loss     tok/s     tokens[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1274 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m   1[0m    [1;35mval[0m [1m1.526[0m    [38;5;244m20.14s[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1084 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  10[0m    [1;32m0.550 ▼[0m    [1m   13[0m    [38;5;244m  3.6k[0m
+  [38;5;244m  20[0m    [1;32m0.323 ▼[0m    [1m   20[0m    [38;5;244m  7.3k[0m
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1345 will be truncated to 1024. Consider pre-splitting your data to save memory.
+[WARNING] Some sequences are longer than 1024 tokens. The longest sentence 1081 will be truncated to 1024. Consider pre-splitting your data to save memory.
+  [38;5;244m  30[0m    [1;35mval[0m [1m0.182[0m    [38;5;244m7.35s[0m
+  [38;5;244m  30[0m    [1;32m0.222 ▼[0m    [1m   14[0m    [38;5;244m 10.9k[0m
+[1;34mtrain[0m [34m██████████████████████████████[0m [1;34m100%[0m [38;5;244m·[0m [1;34m   30[0m[38;5;244m/30[0m

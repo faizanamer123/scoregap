@@ -1,0 +1,68 @@
+{
+  "run2": {
+    "cwe": {
+      "exact_vector_accuracy": 0.6806231742940604,
+      "severity_accuracy": 0.7721518987341772,
+      "mean_metric_accuracy": 0.9319620253164557,
+      "valid_vector_rate": 1.0,
+      "n": 1027
+    },
+    "nocwe": {
+      "exact_vector_accuracy": 0.534,
+      "severity_accuracy": 0.707,
+      "mean_metric_accuracy": 0.899875,
+      "valid_vector_rate": 1.0,
+      "n": 1000
+    },
+    "test_mix": {
+      "exact_vector_accuracy": 0.5735882570593963,
+      "severity_accuracy": 0.7245910126582278,
+      "mean_metric_accuracy": 0.908538496835443,
+      "valid_vector_rate": 1.0
+    }
+  },
+  "r3a": {
+    "cwe": {
+      "exact_vector_accuracy": 0.7458617332035054,
+      "severity_accuracy": 0.815968841285297,
+      "mean_metric_accuracy": 0.9463242453748784,
+      "valid_vector_rate": 1.0,
+      "n": 1027
+    },
+    "nocwe": {
+      "exact_vector_accuracy": 0.601,
+      "severity_accuracy": 0.747,
+      "mean_metric_accuracy": 0.91825,
+      "valid_vector_rate": 0.999,
+      "n": 1000
+    },
+    "test_mix": {
+      "exact_vector_accuracy": 0.6401126679649465,
+      "severity_accuracy": 0.7656215871470302,
+      "mean_metric_accuracy": 0.9258300462512172,
+      "valid_vector_rate": 0.99927
+    }
+  },
+  "r3b": {
+    "cwe": {
+      "exact_vector_accuracy": 0.744888023369036,
+      "severity_accuracy": 0.8169425511197663,
+      "mean_metric_accuracy": 0.9453505355404089,
+      "valid_vector_rate": 1.0,
+      "n": 1027
+    },
+    "nocwe": {
+      "exact_vector_accuracy": 0.603,
+      "severity_accuracy": 0.747,
+      "mean_metric_accuracy": 0.9175,
+      "valid_vector_rate": 0.998,
+      "n": 1000
+    },
+    "test_mix": {
+      "exact_vector_accuracy": 0.6413097663096397,
+      "severity_accuracy": 0.7658844888023368,
+      "mean_metric_accuracy": 0.9250196445959105,
+      "valid_vector_rate": 0.99854
+    }
+  }
+}

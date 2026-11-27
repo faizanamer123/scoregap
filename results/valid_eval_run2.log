@@ -1,0 +1,26 @@
+run2_valid_cwe: 1027 rows, 0 already done, 1027 to run
+  100/1027  1.77 rows/s
+  200/1027  1.73 rows/s
+  300/1027  1.71 rows/s
+  400/1027  1.80 rows/s
+  500/1027  1.95 rows/s
+  600/1027  1.90 rows/s
+  700/1027  1.94 rows/s
+  800/1027  1.86 rows/s
+  900/1027  1.91 rows/s
+  1000/1027  1.98 rows/s
+  1027/1027  2.00 rows/s
+done in 515s -> results/predictions_valid/run2_valid_cwe.jsonl
+run2_valid_nocwe: 1000 rows, 0 already done, 1000 to run
+  100/1000  2.95 rows/s
+  200/1000  3.12 rows/s
+  300/1000  3.15 rows/s
+  400/1000  3.13 rows/s
+  500/1000  3.06 rows/s
+  600/1000  3.01 rows/s
+  700/1000  2.99 rows/s
+  800/1000  2.95 rows/s
+  900/1000  2.90 rows/s
+  1000/1000  2.86 rows/s
+done in 350s -> results/predictions_valid/run2_valid_nocwe.jsonl
+VALID_DONE

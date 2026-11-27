@@ -1,0 +1,25 @@
+# ScoreGap runs fully offline. Run Streamlit from the project folder so this file is used.
+
+[browser]
+# Never send Streamlit usage statistics.
+gatherUsageStats = false
+serverAddress = "127.0.0.1"
+
+[server]
+# Only this computer can open the app.
+address = "127.0.0.1"
+port = 8501
+maxUploadSize = 50
+enableXsrfProtection = true
+
+[client]
+# Hide developer menu items (including the Deploy button, which points at a cloud service).
+toolbarMode = "minimal"
+showErrorDetails = "full"
+
+[theme]
+base = "light"
+primaryColor = "#1D4E6B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F7"
+textColor = "#1B2733"

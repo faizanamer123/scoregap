@@ -1,0 +1,15 @@
+       tfidf_r3_new80k: severity 66.1%, mean metric 87.8%, exact 46.2%, valid 100.0%
+              majority: severity 14.5%, mean metric 65.9%, exact 9.9%, valid 100.0%
+        tfidf_train12k: severity 60.9%, mean metric 86.2%, exact 41.0%, valid 100.0%
+        tfidf_train20k: severity 61.8%, mean metric 86.7%, exact 42.4%, valid 100.0%
+         base_zeroshot: severity 23.6%, mean metric 39.0%, exact 2.4%, valid 63.7%
+          base_fewshot: severity 29.6%, mean metric 70.8%, exact 9.9%, valid 100.0%
+        base_retrieval: severity 49.2%, mean metric 77.6%, exact 27.0%, valid 97.9%
+       base4b_zeroshot: severity 43.1%, mean metric 63.8%, exact 6.8%, valid 99.2%
+        base4b_fewshot: severity 35.5%, mean metric 72.1%, exact 19.1%, valid 94.2%
+                 tuned: severity 66.4%, mean metric 87.4%, exact 49.4%, valid 100.0%
+         tuned_grammar: severity 66.5%, mean metric 87.4%, exact 49.4%, valid 100.0%
+             tuned_r3a: severity 69.9%, mean metric 89.6%, exact 55.5%, valid 100.0%
+     tuned_r3a_grammar: severity 69.8%, mean metric 89.6%, exact 55.5%, valid 100.0%
+            vendor_cna: severity 43.3%, mean metric 77.9%, exact 6.7%, valid 100.0%
+wrote results/final_results.json and results/final_report.md

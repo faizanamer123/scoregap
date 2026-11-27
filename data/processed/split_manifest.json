@@ -1,0 +1,82 @@
+{
+  "created_utc": "2026-11-24T20:51:41+00:00",
+  "seed": 42,
+  "label_rule": "CVSS v3.1 vector and CWE where weaknesses/metrics source == 'nvd@nist.gov'",
+  "date_rules": {
+    "train": "2019-01-01 <= published < 2025-01-01",
+    "valid": "2025-01-01 <= published < 2026-01-01",
+    "test": "published >= 2026-01-01"
+  },
+  "system_prompt_sha256": "594576bf20caaa83d19ab8e5f1f46870ec025eb7ef647719cc900749a4eaae22",
+  "pool_sizes": {
+    "train": 95831,
+    "train_after_exact_dedupe": 88962,
+    "train_after_purge": 88947,
+    "valid": 8807,
+    "test": 14730
+  },
+  "exact_duplicates_removed": 6869,
+  "near_duplicates_purged": 15,
+  "purge_threshold_cosine": 0.9,
+  "sizes": {
+    "train": 12000,
+    "valid": 1000,
+    "valid_gen": 300,
+    "test": 2000
+  },
+  "test_max_sim_to_train": {
+    "0.5": 0.1705,
+    "0.9": 0.4299,
+    "0.99": 0.7303,
+    "1.0": 0.8836
+  },
+  "test_with_cna_vector": 923,
+  "test_with_nist_cwe": 572,
+  "test_wordpress": 1,
+  "train_published_year": {
+    "2022": 2525,
+    "2023": 2392,
+    "2024": 2110,
+    "2021": 2104,
+    "2020": 1961,
+    "2019": 908
+  },
+  "test_published_month": {
+    "2026-01": 175,
+    "2026-02": 250,
+    "2026-03": 345,
+    "2026-04": 222,
+    "2026-05": 257,
+    "2026-06": 182,
+    "2026-07": 200,
+    "2026-08": 104,
+    "2026-09": 144,
+    "2026-10": 95,
+    "2026-11": 26
+  },
+  "test_top_cnas": {
+    "security-advisories@github.com": 501,
+    "416baaa9-dc9f-4396-8d5f-8c081fb06d67": 319,
+    "cna@vuldb.com": 124,
+    "disclosure@vulncheck.com": 116,
+    "psirt@us.ibm.com": 85,
+    "secure@microsoft.com": 74,
+    "cve@mitre.org": 56,
+    "product-security@apple.com": 33,
+    "security_alert@emc.com": 28,
+    "secalert@redhat.com": 24,
+    "mobile.security@samsung.com": 22,
+    "security@apache.org": 20
+  },
+  "sha256": {
+    "test_2026.jsonl": "92727f6b5358302f31cfc1874b6c008c58b83cb45a0cf03b1e7aa020b34c6a89",
+    "test_2026_ids.txt": "0a32e357ae7b6a9d31e181edbf2e66f74e201909a4445d98ba44607e1f5ac966",
+    "train.jsonl": "c9edaf9c3b92cce4e111de996f0ade852ba0983df7f3ae14ee2bab4ceeb44d5a",
+    "valid.jsonl": "94c35b9c3da8411d7eba57291b1502b81c16b1f491c06c033ea9fbcb95797df5",
+    "train_records.jsonl.gz": "fca51acc298d7575ab32d8a27d66da8355be128a249f798eafdc614eab3d65d2",
+    "train_pool_records.jsonl.gz": "0031ee9d2cd269d2f64fa2e0df92b48f38ae58d48ea33e610894130ed9dd7d54",
+    "valid_gen_records.jsonl": "045c937e239af1634b06d640cfffcb2aac0f9c9228d78615378ee29044b0faed",
+    "purged_train_ids.txt": "c7789ee9bb0dde65965800e7113d7c24ee66203d432a140dcc844edb3f3cfefb",
+    "test_similarity.jsonl": "f07bf43b76a054e4852bfa9c24839fec2d81ad7a4fb2b5226622a0128e935a74"
+  }
+}

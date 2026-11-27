@@ -1,0 +1,16 @@
+  tfidf_train20k AV: C=16.0 valid acc=0.968
+  tfidf_train20k AC: C=16.0 valid acc=0.968
+  tfidf_train20k PR: C=1.0 valid acc=0.861
+  tfidf_train20k UI: C=4.0 valid acc=0.970
+  tfidf_train20k S: C=16.0 valid acc=0.990
+  tfidf_train20k C: C=1.0 valid acc=0.848
+  tfidf_train20k I: C=4.0 valid acc=0.876
+  tfidf_train20k A: C=1.0 valid acc=0.953
+  tfidf_train20k CWE: C=16.0 valid acc=0.732
+{
+ "tfidf_train20k": {
+  "n_train": 20000,
+  "features": 82243,
+  "seconds": 279.1
+ }
+}

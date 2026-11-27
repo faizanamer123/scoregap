@@ -1,0 +1,79 @@
+== export R3-A (22:25)
+llama_model_quantize_impl: quant size  =  1050.43 MiB (5.12 BPW)
+
+llama_quantize: quantize time = 23943.97 ms
+llama_quantize:    total time = 23943.97 ms
+-rw-r--r--@ 1 faizanamir  staff  1107408864 Nov 26 22:26 models/gguf/scoregap-1.7b-r3a-q4_k_m.gguf
+2e4739cf736385faaca51f7e6a5d35c61e25b065863aea3339958692a80a02b2  models/gguf/scoregap-1.7b-r3a-q4_k_m.gguf
+== export R3-B (22:26)
+llama_model_quantize_impl: quant size  =  2375.91 MiB (4.95 BPW)
+
+llama_quantize: quantize time = 61997.07 ms
+llama_quantize:    total time = 61997.07 ms
+-rw-r--r--@ 1 faizanamir  staff  2497280576 Nov 26 22:31 models/gguf/scoregap-4b-r3b-q4_k_m.gguf
+003368acb5ea7fa0dc8b722de7e88672fe823b3567e73b05e0d066514d47c447  models/gguf/scoregap-4b-r3b-q4_k_m.gguf
+== validation R3-A (22:31)
+r3a_valid_cwe: 1027 rows, 0 already done, 1027 to run
+  100/1027  1.48 rows/s
+  200/1027  1.39 rows/s
+  300/1027  1.28 rows/s
+  400/1027  1.35 rows/s
+  500/1027  1.48 rows/s
+  600/1027  1.42 rows/s
+  700/1027  1.43 rows/s
+  800/1027  1.35 rows/s
+  900/1027  1.38 rows/s
+  1000/1027  1.43 rows/s
+  1027/1027  1.45 rows/s
+done in 709s -> results/predictions_valid/r3a_valid_cwe.jsonl
+r3a_valid_nocwe: 1000 rows, 0 already done, 1000 to run
+  100/1000  2.78 rows/s
+  200/1000  2.97 rows/s
+  300/1000  3.01 rows/s
+  400/1000  2.96 rows/s
+  500/1000  2.78 rows/s
+  600/1000  2.65 rows/s
+  700/1000  2.58 rows/s
+  800/1000  2.52 rows/s
+  900/1000  2.48 rows/s
+  1000/1000  2.48 rows/s
+done in 404s -> results/predictions_valid/r3a_valid_nocwe.jsonl
+VALID_DONE
+== validation R3-B (22:49)
+r3b_valid_cwe: 1027 rows, 0 already done, 1027 to run
+  100/1027  0.68 rows/s
+  200/1027  0.60 rows/s
+  300/1027  0.60 rows/s
+  400/1027  0.64 rows/s
+  500/1027  0.71 rows/s
+  600/1027  0.66 rows/s
+  700/1027  0.68 rows/s
+  800/1027  0.62 rows/s
+  900/1027  0.63 rows/s
+  1000/1027  0.67 rows/s
+  1027/1027  0.68 rows/s
+done in 1520s -> results/predictions_valid/r3b_valid_cwe.jsonl
+r3b_valid_nocwe: 1000 rows, 0 already done, 1000 to run
+  100/1000  1.28 rows/s
+  200/1000  1.30 rows/s
+  300/1000  1.29 rows/s
+  400/1000  1.24 rows/s
+  500/1000  1.21 rows/s
+  600/1000  1.19 rows/s
+  700/1000  1.18 rows/s
+  800/1000  1.18 rows/s
+  900/1000  1.17 rows/s
+  1000/1000  1.17 rows/s
+done in 856s -> results/predictions_valid/r3b_valid_nocwe.jsonl
+VALID_DONE
+run                     slice        n   exact     sev  mean/m   valid
+run2                    cwe       1027    68.1    77.2    93.2   100.0
+run2                    nocwe     1000    53.4    70.7    90.0   100.0
+run2                    mix               57.4    72.5    90.9
+r3a                     cwe       1027    74.6    81.6    94.6   100.0
+r3a                     nocwe     1000    60.1    74.7    91.8    99.9
+r3a                     mix               64.0    76.6    92.6
+r3b                     cwe       1027    74.5    81.7    94.5   100.0
+r3b                     nocwe     1000    60.3    74.7    91.8    99.8
+r3b                     mix               64.1    76.6    92.5
+CHAIN_DONE (23:29)

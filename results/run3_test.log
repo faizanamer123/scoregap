@@ -1,0 +1,57 @@
+== tuned_r3a (23:30)
+tuned_r3a: 2000 rows, 0 already done, 2000 to run
+  100/2000  2.50 rows/s
+  200/2000  2.60 rows/s
+  300/2000  2.32 rows/s
+  400/2000  2.26 rows/s
+  500/2000  2.23 rows/s
+  600/2000  2.19 rows/s
+  700/2000  1.92 rows/s
+  800/2000  1.90 rows/s
+  900/2000  0.61 rows/s
+  1000/2000  0.10 rows/s
+== resumed 02:29 after stopping orphan workers; llama-server now runs with --cache-ram 0
+== tuned_r3a (02:29)
+tuned_r3a: 2000 rows, 1038 already done, 962 to run
+  100/962  0.02 rows/s
+  200/962  0.03 rows/s
+== resumed 04:43 with a fresh llama-server (throughput had decayed to ~2 tok/s per slot)
+== tuned_r3a (04:43)
+tuned_r3a: 2000 rows, 1309 already done, 691 to run
+== paused 05:58: Mac on battery (21%), throughput ~0.7 rows/min; resumes automatically on AC power
+== Mac restarted (uptime 13 min), on AC; chain relaunched 11:38
+== AC power at 11:38; resuming
+== tuned_r3a (11:38)
+tuned_r3a: 2000 rows, 1372 already done, 628 to run
+  100/628  2.17 rows/s
+  200/628  2.53 rows/s
+  300/628  2.58 rows/s
+  400/628  2.58 rows/s
+  500/628  2.61 rows/s
+  600/628  2.70 rows/s
+  628/628  2.70 rows/s
+done in 233s -> /Volumes/Projects/Hackathon/scoregap/results/predictions/tuned_r3a.jsonl
+== tuned_r3a_grammar (11:42)
+tuned_r3a_grammar: 2000 rows, 0 already done, 2000 to run
+  100/2000  2.98 rows/s
+  200/2000  3.02 rows/s
+  300/2000  2.84 rows/s
+  400/2000  2.91 rows/s
+  500/2000  2.96 rows/s
+  600/2000  2.98 rows/s
+  700/2000  2.76 rows/s
+  800/2000  2.77 rows/s
+  900/2000  2.76 rows/s
+  1000/2000  2.68 rows/s
+  1100/2000  2.68 rows/s
+  1200/2000  2.69 rows/s
+  1300/2000  2.68 rows/s
+  1400/2000  2.65 rows/s
+  1500/2000  2.63 rows/s
+  1600/2000  2.62 rows/s
+  1700/2000  2.65 rows/s
+  1800/2000  2.63 rows/s
+  1900/2000  2.64 rows/s
+  2000/2000  2.66 rows/s
+done in 752s -> /Volumes/Projects/Hackathon/scoregap/results/predictions/tuned_r3a_grammar.jsonl
+TEST_DONE (11:54)

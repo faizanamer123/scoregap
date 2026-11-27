@@ -1,0 +1,36 @@
+{
+  "name": "valid_static_k8",
+  "gguf": "/Volumes/Projects/Hackathon/scoregap/models/gguf/base-1.7b-q4_k_m.gguf",
+  "gguf_sha256": "554621085dbe95ca563b9bd7788ec6439d6f4fcebffdcb4ab473cee249fccfa5",
+  "records": "/Volumes/Projects/Hackathon/scoregap/data/processed/valid_gen_records.jsonl",
+  "records_sha256": "045c937e239af1634b06d640cfffcb2aac0f9c9228d78615378ee29044b0faed",
+  "n_rows": 300,
+  "few_shot_ids": [
+    "CVE-2023-32109",
+    "CVE-2020-35326",
+    "CVE-2019-2214",
+    "CVE-2023-27784",
+    "CVE-2024-5521",
+    "CVE-2021-30824",
+    "CVE-2020-7506",
+    "CVE-2020-18123"
+  ],
+  "few_shot_k": 8,
+  "retrieval_k": null,
+  "system_prompt_sha256": "594576bf20caaa83d19ab8e5f1f46870ec025eb7ef647719cc900749a4eaae22",
+  "decoding": {
+    "temperature": 0,
+    "top_k": 1,
+    "max_tokens": 96,
+    "thinking": false
+  },
+  "server": {
+    "ctx": 16384,
+    "parallel": 8,
+    "gpu_layers": 99,
+    "threads": null
+  },
+  "llama_cpp_version": "version: 1.0.0 (build 12359, commit b1b770d90)",
+  "seconds_this_run": 197.6,
+  "rows_this_run": 300
+}

@@ -1,0 +1,37 @@
+ScoreGap
+Copyright 2026 The ScoreGap authors
+
+The ScoreGap source code and the ScoreGap LoRA adapter and GGUF model are licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+Base model
+  The ScoreGap model is a fine-tune of Qwen/Qwen3-1.7B (https://huggingface.co/Qwen/Qwen3-1.7B),
+  Copyright 2024 Alibaba Cloud, licensed under the Apache License, Version 2.0.
+  ScoreGap is a community project. It is not affiliated with or endorsed by Alibaba Cloud or the Qwen team.
+
+Data
+  This product uses data from the NVD API but is not endorsed or certified by the NVD.
+  Labels (CVSS v3.1 vectors with source "nvd@nist.gov", CWE assignments) come from the NIST National
+  Vulnerability Database (https://nvd.nist.gov, doi:10.18434/M3436), snapshot of 2026-11-24. ScoreGap
+  filtered records and recomputed scores from vectors; this is a modified derivative, not an official
+  NVD product. NIST data are works of the U.S. Government (17 U.S.C. §105) and may be subject to
+  foreign copyright.
+
+  CVE descriptions: Copyright © 1999-2026, The MITRE Corporation. CVE is a trademark of The MITRE
+  Corporation. Used under the CVE Terms of Use (https://www.cve.org/Legal/TermsOfUse): MITRE grants a
+  perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to
+  reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute
+  CVE, provided MITRE's copyright designation and this license are reproduced.
+
+  CWE names: Copyright © 2006-2026, The MITRE Corporation. CWE is a trademark of The MITRE Corporation.
+  Used under the CWE Terms of Use (https://cwe.mitre.org/about/termsofuse.html).
+
+  CVSS is owned by FIRST.Org, Inc. and used by permission (https://www.first.org/cvss/).
+
+Model output
+  ScoreGap's output is a machine estimate of the score NIST analysts would likely assign. It is not NVD
+  data and not an official or authoritative assessment; a human should review it before use.
+
+Software used
+  llama.cpp (MIT), Unsloth (Apache-2.0), Hugging Face Transformers, PEFT and TRL (Apache-2.0),
+  PyTorch (BSD-3-Clause), scikit-learn (BSD-3-Clause), Streamlit (Apache-2.0).
