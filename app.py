@@ -86,7 +86,7 @@ def do_lookup() -> None:
     st.session_state.lookup_msg = None
     cve = ui.normalize_cve_id(st.session_state.get("cve_input"))
     if not cve:
-        st.session_state.lookup_msg = ("error", "Enter a CVE id in the form CVE-2026-24883.")
+        st.session_state.lookup_msg = ("error", "Enter a CVE id in the form CVE-2026-10999.")
         return
     try:
         found = find_cve(cve)
@@ -205,7 +205,7 @@ def single_tab(tuned: dict, base: dict) -> None:
     with right:
         st.markdown("**Look up a CVE**")
         c1, c2 = st.columns([5, 2], vertical_alignment="bottom")
-        c1.text_input("CVE id", key="cve_input", placeholder="CVE-2026-24883", label_visibility="collapsed")
+        c1.text_input("CVE id", key="cve_input", placeholder="CVE-2026-10999", label_visibility="collapsed")
         c2.button("Look up", on_click=do_lookup, width="stretch")
         labels = dict(ui.EXAMPLES)
         st.selectbox("Example", options=list(labels), index=None, key="example", on_change=load_example,

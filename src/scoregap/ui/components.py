@@ -48,7 +48,7 @@ REFERENCE_NOTE = ("Reference data from the local NVD snapshot, not model output.
 
 # Demo examples, all published in 2026 (after the training data ends).
 EXAMPLES = (
-    ("CVE-2026-24883", "GnuPG crash: NIST and the reporter disagree"),
+    ("CVE-2026-10999", "Google Chrome info disclosure: NIST 6.5 vs base model 8.2"),
     ("CVE-2026-22278", "Dell PowerScale login: NIST 9.8 vs vendor 8.1"),
     ("CVE-2026-21433", "Emlog SSRF: no NIST score, only the vendor's"),
     ("CVE-2026-21922", "Oracle: the vendor's vector is inside the text"),
