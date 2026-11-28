@@ -3,7 +3,7 @@
     .venv-convert/bin/python scripts/merge_peft_adapter.py <adapter_dir> <out_dir> [--base models/hf/Qwen3-1.7B]
 
 The merged model is saved in bf16 safetensors with the *base* tokenizer files (which carry the
-non-thinking chat template). See DECISIONS D-11 for the one layout difference (tied lm_head).
+non-thinking chat template). The one layout difference from the base export is the tied lm_head.
 Normally called by scripts/export_gguf.sh --peft <adapter_dir> <name>.
 """
 

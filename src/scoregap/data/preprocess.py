@@ -4,7 +4,7 @@ Label provenance is the core concern here. In NVD JSON, `metrics.cvssMetricV31[]
 can hold scores from several organisations. We identify NIST's own score by
 `source == "nvd@nist.gov"`, never by `type == "Primary"`: in the 2026 feed,
 798 "Primary" entries come from other organisations and 75 NIST entries are
-typed "Secondary" (see DECISIONS.md, D-03).
+typed "Secondary".
 
 Output: data/processed/nvd_records.jsonl.gz and data/processed/preprocess_stats.json
 

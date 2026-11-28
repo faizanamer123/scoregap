@@ -35,7 +35,7 @@ SEVERITY_STYLES = {
 }
 
 LOW_CONFIDENCE = 0.6  # below this, a metric is flagged for a closer human look
-TRAINING_CUTOFF = "2024-12-31"  # last publication date in the training split (DECISIONS D-02)
+TRAINING_CUTOFF = "2024-12-31"  # last publication date in the training split
 
 CONFIDENCE_NOTE = (
     "Model confidence is the model's own probability for the value it chose, among the values "

@@ -1,6 +1,6 @@
 # ScoreGap LoRA settings for mlx_lm.lora (Apple Silicon path).
 # Mirrors the finetune-anywhere defaults (rank 16, alpha 32 -> scale 2.0, lr 2e-4, seed 42).
-# Paths, iteration count and layer count are passed on the command line; see EXPERIMENT_LOG.md for each run.
+# Paths, iteration count and layer count are passed on the command line.
 fine_tune_type: lora
 lora_parameters:
   rank: 16

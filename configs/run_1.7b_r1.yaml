@@ -1,5 +1,5 @@
 # Run 1 (Apple Silicon / MLX): Qwen3-1.7B, 4-bit base, LoRA r16 on the last 16 of 28 layers.
-# Effective batch 8 = micro-batch 4 x 2 accumulation steps (batch 8 hit Metal out-of-memory at step 54, see EXPERIMENT_LOG E-07).
+# Effective batch 8 = micro-batch 4 x 2 accumulation steps (batch 8 hit Metal out-of-memory at step 54).
 # iters counts micro-batches: 1600 micro-batches = 800 optimizer updates = 6,400 examples.
 fine_tune_type: lora
 lora_parameters:

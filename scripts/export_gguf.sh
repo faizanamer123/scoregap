@@ -7,7 +7,7 @@
 # Both paths merge the adapter into the full-precision base (models/hf/Qwen3-1.7B, pinned revision),
 # reuse the base tokenizer files (non-thinking chat template), and convert with the same llama.cpp
 # build (b12359) used for the base-model control, so the two GGUF files differ only in their weights
-# (plus tied-embedding layout for merged PEFT models: see DECISIONS D-11).
+# (plus the tied-embedding layout of merged PEFT models: lm_head is tied to the input embeddings).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 

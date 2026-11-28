@@ -68,7 +68,7 @@ ScoreGap fills the gap with a draft of NIST's likely score, for a human to revie
 
 ## Results
 
-Frozen test set: 2,000 NIST-scored CVEs published in 2026, labels from NIST. The fine-tuned model is the Q4_K_M GGUF running in llama.cpp on an M1 Pro. Brackets are 95% bootstrap intervals. Full report, per-metric and subgroup tables: [results/final_report.md](results/final_report.md).
+Frozen test set: 2,000 NIST-scored CVEs published in 2026, labels from NIST. The fine-tuned model is the Q4_K_M GGUF running in llama.cpp on an M1 Pro. Brackets are 95% bootstrap intervals. Raw numbers: [results/final_results.json](results/final_results.json).
 
 How to read the table:
 - **Exact vector:** all eight parts must match NIST. One wrong letter counts as a miss, so this is the strictest measure.
@@ -92,11 +92,11 @@ How to read the table:
 - **CWE.** The TF-IDF classifier is slightly better at naming the CWE (70.5% vs 69.2%).
 - **Severity.** It is within one band of NIST's on 95.7% of CVEs. Mean score error is 0.77 points.
 - **Confidence you can act on.** On 2025 validation data, when every metric's confidence is at least 0.9 (a quarter of CVEs), the full vector is right 90.7% of the time and the severity band 95.1%.
-- **Selection.** The model was chosen on 2025 validation data by a rule written down before training. The test set was used once ([DECISIONS.md](DECISIONS.md) D-14 to D-16).
+- **Selection.** The model was chosen on 2025 validation data by a rule written down before training. The test set was used once.
 
 ### Before and after
 
-One of five test CVEs drawn at random ([all five, including the misses](results/examples_tuned_r3a.md)). Both models get the same prompt.
+One of five test CVEs drawn at random ([all five, including the misses](results/examples_tuned_r3a.json)). Both models get the same prompt.
 
 > **CVE-2026-49200:** The acer_cgi.log file in the device firmware is accessible without authentication via the web interface. This file contains cleartext login credentials (for web and Telnet), leading to unauthorized system access.
 
@@ -144,16 +144,11 @@ Using the GGUF directly in another llama.cpp client works too. Use the exact sys
 
 | Step | What | Where |
 | --- | --- | --- |
-| Data | NVD JSON 2.0 feeds 2019–2026 (SHA-256 checked). Labels are only vectors whose source is `nvd@nist.gov`. Split by publication date: train ≤ 2025, test = 2026, frozen first. Exact and near-duplicates of test text (TF-IDF cosine ≥ 0.90) removed. | `src/scoregap/data/`, [data/README.md](data/README.md) |
+| Data | NVD JSON 2.0 feeds 2019–2026 (SHA-256 checked). Labels are only vectors whose source is `nvd@nist.gov`. Split by publication date: train ≤ 2025, test = 2026, frozen first. Exact and near-duplicates of test text (TF-IDF cosine ≥ 0.90) removed. | `src/scoregap/data/` |
 | Training | LoRA r16/α32 on all attention and MLP projections of `Qwen/Qwen3-1.7B` @ `70d244cc`, 16-bit, Unsloth. Newest 80,000 NIST-scored CVEs (2022–2025), 1 epoch, lr 2e-4 cosine, batch 8, loss on the answer only. **One free Kaggle T4**, 3.9 GiB peak VRAM. | `scripts/train_unsloth.py`, `notebooks/train_scoregap_run3_kaggle.ipynb` |
 | Export | Merged in bf16 → llama.cpp `convert_hf_to_gguf.py` → `llama-quantize Q4_K_M` (1.1 GB) | `scripts/export_gguf.sh` |
 | Inference | llama.cpp server on 127.0.0.1; parser, validator and a CVSS 3.1 calculator verified against 352,610 NVD scores (0 mismatches) | `src/scoregap/inference/` |
-| Evaluation | Ten other systems (base models zero-, few-shot and retrieval, TF-IDF, majority, the vendor score, our earlier fine-tune) on the same frozen rows, paired bootstrap, subgroup analysis, confidence calibration, speed | `src/scoregap/evaluation/`, [results/final_report.md](results/final_report.md) |
-
-Every decision and every number has a dated entry in [DECISIONS.md](DECISIONS.md) and [EXPERIMENT_LOG.md](EXPERIMENT_LOG.md), including what did not work:
-- **The first Mac (MLX) run** was too slow.
-- **A Kaggle session was cancelled** mid-training.
-- **A 4B model** gave no gain over the 1.7B.
+| Evaluation | Ten other systems (base models zero-, few-shot and retrieval, TF-IDF, majority, the vendor score, our earlier fine-tune) on the same frozen rows, paired bootstrap, subgroup analysis, confidence calibration, speed | `src/scoregap/evaluation/`, [results/final_results.json](results/final_results.json) |
 
 ## Reproduce
 

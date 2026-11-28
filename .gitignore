@@ -6,7 +6,7 @@ __pycache__/
 .pytest_cache/
 .DS_Store
 
-# raw NVD feeds are re-downloadable (see data/README.md); never commit them
+# raw NVD feeds are re-downloadable (python -m scoregap.data.download); never commit them
 data/raw/*
 !data/raw/manifest.json
 # large generated tables; the frozen test set, its ids and the manifests ARE committed
@@ -34,3 +34,7 @@ results/raw/*.jsonl
 !results/raw/.gitkeep
 release/
 results/download_*.log
+
+# notes and generated reports stay local; README.md is the only Markdown file in git
+*.md
+!/README.md
