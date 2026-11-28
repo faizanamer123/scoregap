@@ -22,7 +22,7 @@ quantization: Q4_K_M GGUF (llama.cpp build 12359), 1.1 GB; all reported results 
 runtime: llama.cpp
 hardware_tested: Apple MacBook Pro 14-inch (M1 Pro, 16 GB RAM, macOS 26.3.1), llama.cpp Metal. 0.76 s per CVE in
   the app (median), 1.97 CVEs/s batched, 1.6 GB RAM; CPU only 2.6 s per CVE
-demo_video: ⟪DEMO_POST_URL⟫
+demo_video: https://www.linkedin.com/posts/faizan-amir-88875a352_qwenlocalhackathon-ugcPost-7532399856154198017-bVNf/
 repo_link: https://github.com/faizanamer123/scoregap
 before_after:
   prompt: '[Same ScoreGap system prompt for both models; held-out test CVE-2026-49200, published 2026-05-29, drawn
