@@ -389,6 +389,55 @@ def batch_result_row(row_id: str, description: str, res: Mapping | None) -> dict
     }
 
 
+REFERENCE_COLUMNS = ("nist_score", "nist_severity", "vs_nist", "vendor_score", "vendor_severity")
+
+
+def batch_reference(row: Mapping, lookup: Mapping | None) -> dict:
+    """NIST and vendor reference columns for a batch row whose id was found in the local snapshot.
+
+    nist_severity is NOT_SCORED when the CVE is in the snapshot but NIST has not scored it, and
+    empty when the id was not found (or the row has no CVE id), so the two cases stay distinct.
+    """
+    out = {"nist_score": None, "nist_severity": "", "vs_nist": "", "vendor_score": None, "vendor_severity": ""}
+    if not lookup:
+        return out
+    vendor = parse_vector_safe(lookup.get("cna_vector"))
+    if vendor:
+        out.update(vendor_score=vendor["score"], vendor_severity=vendor["severity"])
+    nist = parse_vector_safe(lookup.get("nist_vector"))
+    if not nist:
+        out["nist_severity"] = NOT_SCORED
+        return out
+    out.update(nist_score=nist["score"], nist_severity=nist["severity"])
+    if row.get("model_ok"):
+        if row.get("vector") == nist["vector"]:
+            out["vs_nist"] = "exact match"
+        elif severity_key(row.get("severity")) == severity_key(nist["severity"]):
+            out["vs_nist"] = "same severity"
+        else:
+            out["vs_nist"] = "differs"
+    return out
+
+
+def batch_reference_summary(rows: Iterable[Mapping]) -> str | None:
+    """One sentence on how a batch compares with NIST, or None when no row was found in the snapshot."""
+    found = [r for r in rows if r.get("nist_severity")]
+    if not found:
+        return None
+    scored = [r for r in found if r.get("nist_score") is not None]
+    unscored = len(found) - len(scored)
+    if not scored:
+        return (f"NIST has not scored any of the {len(found)} CVEs found in the local snapshot. "
+                "These are the vulnerabilities ScoreGap is for; review the \"check first\" metrics before use.")
+    exact = sum(r.get("vs_nist") == "exact match" for r in scored)
+    same = sum(r.get("vs_nist") in ("exact match", "same severity") for r in scored)
+    text = (f"NIST has scored {len(scored)} of the {len(found)} CVEs found in the local snapshot. On those, "
+            f"ScoreGap matches NIST's vector exactly on {exact} and its severity on {same}.")
+    if unscored:
+        text += f" The other {unscored} have no NIST score."
+    return text
+
+
 def severity_counts(rows: Iterable[Mapping]) -> dict[str, int]:
     """Counts in fixed order CRITICAL..NONE, then NOT SCORED."""
     counts = {s: 0 for s in (*SEVERITY_ORDER, NOT_SCORED)}

@@ -376,6 +376,28 @@ def test_batch_result_row_success_and_failure():
     assert ui.batch_result_row("x", "y", None)["severity"] == ui.NOT_SCORED
 
 
+def test_batch_reference_columns_and_summary():
+    row = ui.batch_result_row("CVE-2026-1", "d", make_result())  # V_DRAFT, 9.8 CRITICAL
+    exact = ui.batch_reference(row, {"nist_vector": V_DRAFT, "cna_vector": V_VENDOR})
+    assert exact["vs_nist"] == "exact match" and exact["nist_score"] == 9.8 and exact["nist_severity"] == "CRITICAL"
+    assert exact["vendor_score"] == 7.3
+    differs = ui.batch_reference(row, {"nist_vector": V_VENDOR})
+    assert differs["vs_nist"] == "differs" and differs["vendor_score"] is None
+    unscored = ui.batch_reference(row, {"nist_vector": None, "cna_vector": V_VENDOR})
+    assert unscored["nist_severity"] == ui.NOT_SCORED and unscored["nist_score"] is None and unscored["vs_nist"] == ""
+    missing = ui.batch_reference(row, None)
+    assert missing["nist_severity"] == "" and set(missing) == set(ui.REFERENCE_COLUMNS)
+    failed = ui.batch_reference(ui.batch_result_row("x", "", None), {"nist_vector": V_DRAFT})
+    assert failed["vs_nist"] == ""
+
+    assert ui.batch_reference_summary([{**row, **missing}]) is None
+    none_scored = ui.batch_reference_summary([{**row, **unscored}] * 3)
+    assert none_scored.startswith("NIST has not scored any of the 3 CVEs")
+    mixed = ui.batch_reference_summary([{**row, **exact}, {**row, **differs}, {**row, **unscored}, {**row, **missing}])
+    assert "NIST has scored 2 of the 3 CVEs" in mixed and "exactly on 1 and its severity on 1" in mixed
+    assert "The other 1 have no NIST score" in mixed
+
+
 def test_severity_counts_order_and_unknowns():
     rows = [{"severity": "HIGH"}, {"severity": "HIGH"}, {"severity": "LOW"}, {"severity": None}, {"severity": "odd"}]
     counts = ui.severity_counts(rows)

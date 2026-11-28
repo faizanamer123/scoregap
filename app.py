@@ -374,6 +374,7 @@ def batch_tab(tuned: dict) -> None:
             if st.button(f"Score {len(rows)} rows", type="primary", disabled=bool(tuned["problem"])):
                 results = run_batch(rows, tuned)
                 if results is not None:
+                    add_references(results)
                     st.session_state.batch = {"file": upload.name, "rows": results}
 
     batch = st.session_state.get("batch")
@@ -381,15 +382,32 @@ def batch_tab(tuned: dict) -> None:
         st.divider()
         st.subheader(f"Results for {batch['file']}", anchor=False)
         st.markdown(ui.severity_counts_html(ui.severity_counts(batch["rows"])), unsafe_allow_html=True)
+        summary = ui.batch_reference_summary(batch["rows"])
+        if summary:
+            st.info(summary)
         df = pd.DataFrame(batch["rows"])
-        styled = df.style.map(lambda v: f"background-color: {ui.severity_style(v)['soft']}", subset=["severity"])
-        order = ["id", "score", "severity", "vector", "cwe", "min_confidence", "low_confidence_metrics", "cwe_name",
-                 "description", "cvss_text_removed", "model_ok", "errors", "seconds"]
+        # A blank "check first" cell would look like missing data: show a dash when every metric is >= 60%.
+        df["low_confidence_metrics"] = [m if (m or not ok) else "—" for m, ok in
+                                        zip(df["low_confidence_metrics"], df["model_ok"])]
+        has_refs = summary is not None
+        tinted = ["severity", "nist_severity"] if has_refs else ["severity"]
+        styled = df.style.map(lambda v: f"background-color: {ui.severity_style(v)['soft']}", subset=tinted)
+        refs = ["nist_score", "nist_severity", "vs_nist", "vendor_score"] if has_refs else []
+        order = ["id", "score", "severity", *refs, "vector", "cwe", "min_confidence", "low_confidence_metrics",
+                 "cwe_name", "description", "cvss_text_removed", "model_ok", "errors", "seconds"]
         st.dataframe(styled, hide_index=True, width="stretch", column_order=order, column_config={
             "score": st.column_config.NumberColumn("score", format="%.1f"),
+            "nist_score": st.column_config.NumberColumn("NIST score", format="%.1f",
+                                                        help="NIST's published score (local snapshot, reference only)"),
+            "nist_severity": st.column_config.TextColumn("NIST severity"),
+            "vs_nist": st.column_config.TextColumn("vs NIST"),
+            "vendor_score": st.column_config.NumberColumn("vendor score", format="%.1f",
+                                                          help="The CVE issuer's own score (local snapshot)"),
             "min_confidence": st.column_config.ProgressColumn("lowest model confidence", min_value=0.0,
                                                               max_value=1.0, format="percent", width="small"),
-            "low_confidence_metrics": st.column_config.TextColumn("check first", width="small"),
+            "low_confidence_metrics": st.column_config.TextColumn(
+                "check first (<60%)", width="small",
+                help="Metrics whose model confidence is below 60%. A dash means every metric is at least 60%."),
             "cwe_name": st.column_config.TextColumn("cwe name", width="medium"),
             "description": st.column_config.TextColumn(width="large"),
             "seconds": st.column_config.NumberColumn(format="%.2f")})
@@ -397,6 +415,13 @@ def batch_tab(tuned: dict) -> None:
                            file_name=batch["file"].rsplit(".", 1)[0] + "_scored.csv", mime="text/csv",
                            type="primary", on_click="ignore")
         st.markdown(ui.disclaimer_html(DISCLAIMER), unsafe_allow_html=True)
+
+
+def add_references(results: list[dict]) -> None:
+    """Attach NIST and vendor reference columns to batch rows whose id is a CVE in the local snapshot."""
+    for r in results:
+        cve = ui.normalize_cve_id(r.get("id"))
+        r.update(ui.batch_reference(r, safe_lookup(cve) if cve else None))
 
 
 def safe_lookup(cve: str) -> dict | None:
