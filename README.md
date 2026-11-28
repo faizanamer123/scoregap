@@ -166,15 +166,6 @@ Using the GGUF directly in another llama.cpp client works too. Use the exact sys
 - **Evaluate.** `scripts/run_r3a_test.sh` then `scripts/run_final_eval.sh`.
 - **Caveat.** NVD feeds change daily, so a new download gives slightly different rows. Our snapshot's hashes are in `data/raw/manifest.json`.
 
-## What it is not, and known limits
-
-- **Not a scanner.** It does not find vulnerabilities in your systems. It scores vulnerabilities that are already described in text.
-- **Not NIST's official score.** It predicts what NIST would likely say, not the "true" risk. A person should review each draft, starting with the metrics flagged "check first".
-- **Not a complete priority list on its own.** A CVSS base score ignores whether attackers are already exploiting the bug and how important the affected system is to you. Combine it with CISA's KEV catalogue, exploit-likelihood scores such as EPSS, and your own asset list.
-- **Text quality matters.** Short or vague descriptions give weaker answers.
-- **CWE is weaker than the vector.** The weakness type is less reliable than the CVSS vector.
-- **Biased test sample.** The test set covers the kinds of CVEs NIST still scores.
-- **CVSS v3.1 only.** It produces base metrics only, with no v4.0.
 
 ## Glossary
 
